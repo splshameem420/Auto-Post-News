@@ -106,7 +106,8 @@
             "ISLAMIC LIFE",
             "SECULARISM",
             "RUSSIA UKRAINE WAR",
-            "STATE POLITICS"
+            "STATE POLITICS",
+            "MEDIA AND POLITICS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -505,6 +506,10 @@
             {
                 "Name": "STATE POLITICS",
                 "ID": 1716
+            },
+            {
+                "Name": "MEDIA AND POLITICS",
+                "ID": 1726
             }
         ]
     },

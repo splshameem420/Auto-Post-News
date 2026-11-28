@@ -158,7 +158,9 @@
             "ISRAELI-PALESTINIAN CONFLICT",
             "ACCIDENT",
             "ARCHAEOLOGY",
-            "SUDAN CRISIS"
+            "SUDAN CRISIS",
+            "MYANMAR CONFLICT",
+            "LNG, RENEWABLE ENERGY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -757,6 +759,14 @@
             {
                 "Name": "SUDAN CRISIS",
                 "ID": 1718
+            },
+            {
+                "Name": "MYANMAR CONFLICT",
+                "ID": 1734
+            },
+            {
+                "Name": "LNG, RENEWABLE ENERGY",
+                "ID": 1740
             }
         ]
     },
@@ -1234,7 +1244,8 @@
             "LITERATURE",
             "ONION FARMING",
             "ARCHAEOLOGY",
-            "TEA RESEARCH"
+            "TEA RESEARCH",
+            "BOOK FAIR"
         ],
         "Sub Categories": [
             {
@@ -1264,6 +1275,10 @@
             {
                 "Name": "TEA RESEARCH",
                 "ID": 1701
+            },
+            {
+                "Name": "BOOK FAIR",
+                "ID": 1729
             }
         ]
     },
