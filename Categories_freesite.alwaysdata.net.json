@@ -107,7 +107,8 @@
             "SECULARISM",
             "RUSSIA UKRAINE WAR",
             "STATE POLITICS",
-            "MEDIA AND POLITICS"
+            "MEDIA AND POLITICS",
+            "CLIMATE DISASTER"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -510,6 +511,10 @@
             {
                 "Name": "MEDIA AND POLITICS",
                 "ID": 1726
+            },
+            {
+                "Name": "CLIMATE DISASTER",
+                "ID": 1732
             }
         ]
     },
