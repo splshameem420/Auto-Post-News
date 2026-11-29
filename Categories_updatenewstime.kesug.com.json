@@ -162,7 +162,9 @@
             "MYANMAR CONFLICT",
             "LNG",
             "RENEWABLE ENERGY",
-            "ISRAEL"
+            "ISRAEL",
+            "MILITARY TECH",
+            "NATIONAL ROUNDUP"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -773,6 +775,14 @@
             {
                 "Name": "ISRAEL",
                 "ID": 1756
+            },
+            {
+                "Name": "MILITARY TECH",
+                "ID": 1767
+            },
+            {
+                "Name": "NATIONAL ROUNDUP",
+                "ID": 1770
             }
         ]
     },

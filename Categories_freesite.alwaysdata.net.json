@@ -108,7 +108,10 @@
             "RUSSIA UKRAINE WAR",
             "STATE POLITICS",
             "MEDIA AND POLITICS",
-            "CLIMATE DISASTER"
+            "CLIMATE DISASTER",
+            "COURT NEWS",
+            "ACCIDENT",
+            "LOCAL GOVERNMENT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -515,6 +518,18 @@
             {
                 "Name": "CLIMATE DISASTER",
                 "ID": 1732
+            },
+            {
+                "Name": "COURT NEWS",
+                "ID": 1750
+            },
+            {
+                "Name": "ACCIDENT",
+                "ID": 1755
+            },
+            {
+                "Name": "LOCAL GOVERNMENT",
+                "ID": 1759
             }
         ]
     },
