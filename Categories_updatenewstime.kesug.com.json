@@ -161,7 +161,8 @@
             "SUDAN CRISIS",
             "MYANMAR CONFLICT",
             "LNG",
-            "RENEWABLE ENERGY"
+            "RENEWABLE ENERGY",
+            "ISRAEL"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -768,6 +769,10 @@
             {
                 "Name": "LNG, RENEWABLE ENERGY",
                 "ID": 1740
+            },
+            {
+                "Name": "ISRAEL",
+                "ID": 1756
             }
         ]
     },
@@ -1194,7 +1199,8 @@
             "CELEBRITY",
             "HOLLYWOOD",
             "DHALLYWOOD",
-            "MOVIES AND FASHION"
+            "MOVIES AND FASHION",
+            "MUSIC HISTORY"
         ],
         "Sub Categories": [
             {
@@ -1232,6 +1238,10 @@
             {
                 "Name": "MOVIES AND FASHION",
                 "ID": 1309
+            },
+            {
+                "Name": "MUSIC HISTORY",
+                "ID": 1750
             }
         ]
     },

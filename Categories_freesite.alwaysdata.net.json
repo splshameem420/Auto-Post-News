@@ -1208,7 +1208,8 @@
             "ELDERLY WELFARE",
             "LANGUAGE CULTURE",
             "SOCIAL SERVICE",
-            "RURAL LIFE"
+            "RURAL LIFE",
+            "SOCIAL WORK"
         ],
         "Sub Categories": [
             {
@@ -1230,6 +1231,10 @@
             {
                 "Name": "RURAL LIFE",
                 "ID": 1500
+            },
+            {
+                "Name": "SOCIAL WORK",
+                "ID": 1739
             }
         ]
     },
