@@ -164,7 +164,9 @@
             "RENEWABLE ENERGY",
             "ISRAEL",
             "MILITARY TECH",
-            "NATIONAL ROUNDUP"
+            "NATIONAL ROUNDUP",
+            "ELECTION",
+            "ISRAEL COALITION"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -783,6 +785,14 @@
             {
                 "Name": "NATIONAL ROUNDUP",
                 "ID": 1770
+            },
+            {
+                "Name": "ELECTION",
+                "ID": 1779
+            },
+            {
+                "Name": "ISRAEL COALITION",
+                "ID": 1783
             }
         ]
     },

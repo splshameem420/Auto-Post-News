@@ -111,7 +111,9 @@
             "CLIMATE DISASTER",
             "COURT NEWS",
             "ACCIDENT",
-            "LOCAL GOVERNMENT"
+            "LOCAL GOVERNMENT",
+            "INTERNATIONAL JUSTICE",
+            "US FOREIGN POLICY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -530,6 +532,14 @@
             {
                 "Name": "LOCAL GOVERNMENT",
                 "ID": 1759
+            },
+            {
+                "Name": "INTERNATIONAL JUSTICE",
+                "ID": 1764
+            },
+            {
+                "Name": "US FOREIGN POLICY",
+                "ID": 1776
             }
         ]
     },
@@ -1031,7 +1041,8 @@
             "BADMINTON",
             "BOXING",
             "PADEL",
-            "FOOTBALL GOVERNANCE"
+            "FOOTBALL GOVERNANCE",
+            "FORMULA 1"
         ],
         "ID": 59,
         "Sub Categories": [
@@ -1062,6 +1073,10 @@
             {
                 "Name": "FOOTBALL GOVERNANCE",
                 "ID": 924
+            },
+            {
+                "Name": "FORMULA 1",
+                "ID": 1770
             }
         ]
     },
