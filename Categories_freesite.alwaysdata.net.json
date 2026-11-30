@@ -114,7 +114,9 @@
             "LOCAL GOVERNMENT",
             "INTERNATIONAL JUSTICE",
             "US FOREIGN POLICY",
-            "WEIRD NEWS"
+            "WEIRD NEWS",
+            "FOREIGN POLICY",
+            "SPAIN ELECTION"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -545,6 +547,14 @@
             {
                 "Name": "WEIRD NEWS",
                 "ID": 1787
+            },
+            {
+                "Name": "FOREIGN POLICY",
+                "ID": 1793
+            },
+            {
+                "Name": "SPAIN ELECTION",
+                "ID": 1798
             }
         ]
     },

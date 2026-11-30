@@ -168,7 +168,9 @@
             "ELECTION",
             "ISRAEL COALITION",
             "IMMIGRATION",
-            "LEGISLATION"
+            "LEGISLATION",
+            "POLITICAL HISTORY",
+            "POLITICAL NEWS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -803,6 +805,14 @@
             {
                 "Name": "LEGISLATION",
                 "ID": 1795
+            },
+            {
+                "Name": "POLITICAL HISTORY",
+                "ID": 1806
+            },
+            {
+                "Name": "POLITICAL NEWS",
+                "ID": 1810
             }
         ]
     },
