@@ -113,7 +113,8 @@
             "ACCIDENT",
             "LOCAL GOVERNMENT",
             "INTERNATIONAL JUSTICE",
-            "US FOREIGN POLICY"
+            "US FOREIGN POLICY",
+            "WEIRD NEWS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -540,6 +541,10 @@
             {
                 "Name": "US FOREIGN POLICY",
                 "ID": 1776
+            },
+            {
+                "Name": "WEIRD NEWS",
+                "ID": 1787
             }
         ]
     },

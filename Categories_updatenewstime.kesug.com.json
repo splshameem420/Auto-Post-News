@@ -166,7 +166,9 @@
             "MILITARY TECH",
             "NATIONAL ROUNDUP",
             "ELECTION",
-            "ISRAEL COALITION"
+            "ISRAEL COALITION",
+            "IMMIGRATION",
+            "LEGISLATION"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -793,6 +795,14 @@
             {
                 "Name": "ISRAEL COALITION",
                 "ID": 1783
+            },
+            {
+                "Name": "IMMIGRATION",
+                "ID": 1790
+            },
+            {
+                "Name": "LEGISLATION",
+                "ID": 1795
             }
         ]
     },
