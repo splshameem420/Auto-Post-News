@@ -173,7 +173,10 @@
             "POLITICAL NEWS",
             "LIBERATION WAR",
             "TELEMEDICINE",
-            "ELECTORAL REFORM"
+            "ELECTORAL REFORM",
+            "DEFENCE",
+            "GUN LAWS",
+            "DEATH PENALTY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -828,6 +831,18 @@
             {
                 "Name": "ELECTORAL REFORM",
                 "ID": 1825
+            },
+            {
+                "Name": "DEFENCE",
+                "ID": 1831
+            },
+            {
+                "Name": "GUN LAWS",
+                "ID": 1835
+            },
+            {
+                "Name": "DEATH PENALTY",
+                "ID": 1844
             }
         ]
     },

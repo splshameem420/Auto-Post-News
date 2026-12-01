@@ -119,7 +119,10 @@
             "SPAIN ELECTION",
             "SEXUAL ASSAULT",
             "CIVIL SERVICE EXAM",
-            "ADMINISTRATION"
+            "ADMINISTRATION",
+            "US SUPREME COURT",
+            "INTERNATIONAL TRADE",
+            "DIPLOMATIC RELATIONS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -570,6 +573,18 @@
             {
                 "Name": "ADMINISTRATION",
                 "ID": 1821
+            },
+            {
+                "Name": "US SUPREME COURT",
+                "ID": 1827
+            },
+            {
+                "Name": "INTERNATIONAL TRADE",
+                "ID": 1832
+            },
+            {
+                "Name": "DIPLOMATIC RELATIONS",
+                "ID": 1835
             }
         ]
     },
