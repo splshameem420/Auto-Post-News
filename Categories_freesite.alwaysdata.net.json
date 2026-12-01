@@ -116,7 +116,10 @@
             "US FOREIGN POLICY",
             "WEIRD NEWS",
             "FOREIGN POLICY",
-            "SPAIN ELECTION"
+            "SPAIN ELECTION",
+            "SEXUAL ASSAULT",
+            "CIVIL SERVICE EXAM",
+            "ADMINISTRATION"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -555,6 +558,18 @@
             {
                 "Name": "SPAIN ELECTION",
                 "ID": 1798
+            },
+            {
+                "Name": "SEXUAL ASSAULT",
+                "ID": 1804
+            },
+            {
+                "Name": "CIVIL SERVICE EXAM",
+                "ID": 1810
+            },
+            {
+                "Name": "ADMINISTRATION",
+                "ID": 1821
             }
         ]
     },
@@ -1057,7 +1072,8 @@
             "BOXING",
             "PADEL",
             "FOOTBALL GOVERNANCE",
-            "FORMULA 1"
+            "FORMULA 1",
+            "ATHLETICS"
         ],
         "ID": 59,
         "Sub Categories": [
@@ -1092,6 +1108,10 @@
             {
                 "Name": "FORMULA 1",
                 "ID": 1770
+            },
+            {
+                "Name": "ATHLETICS",
+                "ID": 1815
             }
         ]
     },

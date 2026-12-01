@@ -170,7 +170,10 @@
             "IMMIGRATION",
             "LEGISLATION",
             "POLITICAL HISTORY",
-            "POLITICAL NEWS"
+            "POLITICAL NEWS",
+            "LIBERATION WAR",
+            "TELEMEDICINE",
+            "ELECTORAL REFORM"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -813,6 +816,18 @@
             {
                 "Name": "POLITICAL NEWS",
                 "ID": 1810
+            },
+            {
+                "Name": "LIBERATION WAR",
+                "ID": 1813
+            },
+            {
+                "Name": "TELEMEDICINE",
+                "ID": 1820
+            },
+            {
+                "Name": "ELECTORAL REFORM",
+                "ID": 1825
             }
         ]
     },
