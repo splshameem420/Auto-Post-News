@@ -125,7 +125,10 @@
             "DIPLOMATIC RELATIONS",
             "INTERNATIONAL NEWS",
             "CULTURAL HERITAGE",
-            "ILLEGAL WEAPONS"
+            "ILLEGAL WEAPONS",
+            "COURT CASE",
+            "ISRAELI POLITICS",
+            "ELECTROCUTION ACCIDENT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -600,6 +603,18 @@
             {
                 "Name": "ILLEGAL WEAPONS",
                 "ID": 1862
+            },
+            {
+                "Name": "COURT CASE",
+                "ID": 1873
+            },
+            {
+                "Name": "ISRAELI POLITICS",
+                "ID": 1878
+            },
+            {
+                "Name": "ELECTROCUTION ACCIDENT",
+                "ID": 1883
             }
         ]
     },

@@ -179,7 +179,8 @@
             "DEATH PENALTY",
             "POLITICAL CONTROVERSY",
             "NATIONAL AND INTERNATIONAL NEWS",
-            "SLEEP RESEARCH"
+            "SLEEP RESEARCH",
+            "DRUG TRAFFICKING"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -858,6 +859,10 @@
             {
                 "Name": "SLEEP RESEARCH",
                 "ID": 1862
+            },
+            {
+                "Name": "DRUG TRAFFICKING",
+                "ID": 1880
             }
         ]
     },
@@ -1341,7 +1346,8 @@
             "ONION FARMING",
             "ARCHAEOLOGY",
             "TEA RESEARCH",
-            "BOOK FAIR"
+            "BOOK FAIR",
+            "FESTIVAL"
         ],
         "Sub Categories": [
             {
@@ -1375,6 +1381,10 @@
             {
                 "Name": "BOOK FAIR",
                 "ID": 1729
+            },
+            {
+                "Name": "FESTIVAL",
+                "ID": 1868
             }
         ]
     },
