@@ -176,7 +176,10 @@
             "ELECTORAL REFORM",
             "DEFENCE",
             "GUN LAWS",
-            "DEATH PENALTY"
+            "DEATH PENALTY",
+            "POLITICAL CONTROVERSY",
+            "NATIONAL AND INTERNATIONAL NEWS",
+            "SLEEP RESEARCH"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -843,6 +846,18 @@
             {
                 "Name": "DEATH PENALTY",
                 "ID": 1844
+            },
+            {
+                "Name": "POLITICAL CONTROVERSY",
+                "ID": 1851
+            },
+            {
+                "Name": "NATIONAL AND INTERNATIONAL NEWS",
+                "ID": 1861
+            },
+            {
+                "Name": "SLEEP RESEARCH",
+                "ID": 1862
             }
         ]
     },

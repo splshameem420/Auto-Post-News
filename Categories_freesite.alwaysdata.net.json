@@ -122,7 +122,10 @@
             "ADMINISTRATION",
             "US SUPREME COURT",
             "INTERNATIONAL TRADE",
-            "DIPLOMATIC RELATIONS"
+            "DIPLOMATIC RELATIONS",
+            "INTERNATIONAL NEWS",
+            "CULTURAL HERITAGE",
+            "ILLEGAL WEAPONS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -585,6 +588,18 @@
             {
                 "Name": "DIPLOMATIC RELATIONS",
                 "ID": 1835
+            },
+            {
+                "Name": "INTERNATIONAL NEWS",
+                "ID": 1846
+            },
+            {
+                "Name": "CULTURAL HERITAGE",
+                "ID": 1851
+            },
+            {
+                "Name": "ILLEGAL WEAPONS",
+                "ID": 1862
             }
         ]
     },
@@ -616,7 +631,9 @@
             "CORPORATE SCANDAL",
             "STOCK MARKET",
             "ECONOMY NEWS",
-            "MOBILE BANKING"
+            "MOBILE BANKING",
+            "MARKET SURVEILLANCE",
+            "FINANCE"
         ],
         "ID": 205,
         "Sub Categories": [
@@ -659,6 +676,14 @@
             {
                 "Name": "MOBILE BANKING",
                 "ID": 1694
+            },
+            {
+                "Name": "MARKET SURVEILLANCE",
+                "ID": 1856
+            },
+            {
+                "Name": "FINANCE",
+                "ID": 1867
             }
         ]
     },
