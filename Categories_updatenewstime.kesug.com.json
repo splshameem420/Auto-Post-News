@@ -182,7 +182,8 @@
             "SLEEP RESEARCH",
             "DRUG TRAFFICKING",
             "DISASTER NEWS",
-            "AI CONTROVERSY"
+            "AI CONTROVERSY",
+            "CITY NEWS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -873,6 +874,10 @@
             {
                 "Name": "AI CONTROVERSY",
                 "ID": 1898
+            },
+            {
+                "Name": "CITY NEWS",
+                "ID": 1906
             }
         ]
     },

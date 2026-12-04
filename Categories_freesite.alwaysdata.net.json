@@ -128,7 +128,9 @@
             "ILLEGAL WEAPONS",
             "COURT CASE",
             "ISRAELI POLITICS",
-            "ELECTROCUTION ACCIDENT"
+            "ELECTROCUTION ACCIDENT",
+            "MURDER CASE",
+            "RESCUE"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -615,6 +617,14 @@
             {
                 "Name": "ELECTROCUTION ACCIDENT",
                 "ID": 1883
+            },
+            {
+                "Name": "MURDER CASE",
+                "ID": 1904
+            },
+            {
+                "Name": "RESCUE",
+                "ID": 1908
             }
         ]
     },
