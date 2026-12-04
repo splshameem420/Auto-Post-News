@@ -183,7 +183,9 @@
             "DRUG TRAFFICKING",
             "DISASTER NEWS",
             "AI CONTROVERSY",
-            "CITY NEWS"
+            "CITY NEWS",
+            "BORDER INCIDENT",
+            "AFGHANISTAN"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -878,6 +880,14 @@
             {
                 "Name": "CITY NEWS",
                 "ID": 1906
+            },
+            {
+                "Name": "BORDER INCIDENT",
+                "ID": 1925
+            },
+            {
+                "Name": "AFGHANISTAN",
+                "ID": 1930
             }
         ]
     },
@@ -1554,6 +1564,19 @@
             {
                 "Name": "JOB CIRCULAR",
                 "ID": 1636
+            }
+        ]
+    },
+    {
+        "Category Name": "EVENTS",
+        "ID": 1916,
+        "Filter": [
+            "YOUTH EVENTS"
+        ],
+        "Sub Categories": [
+            {
+                "Name": "YOUTH EVENTS",
+                "ID": 1917
             }
         ]
     }

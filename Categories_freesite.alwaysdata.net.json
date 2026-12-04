@@ -130,7 +130,10 @@
             "ISRAELI POLITICS",
             "ELECTROCUTION ACCIDENT",
             "MURDER CASE",
-            "RESCUE"
+            "RESCUE",
+            "GEOPOLITICAL CONFLICT",
+            "RELIGION POLICY",
+            "TECHNOLOGY POLICY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -625,6 +628,18 @@
             {
                 "Name": "RESCUE",
                 "ID": 1908
+            },
+            {
+                "Name": "GEOPOLITICAL CONFLICT",
+                "ID": 1915
+            },
+            {
+                "Name": "RELIGION POLICY",
+                "ID": 1924
+            },
+            {
+                "Name": "TECHNOLOGY POLICY",
+                "ID": 1928
             }
         ]
     },
