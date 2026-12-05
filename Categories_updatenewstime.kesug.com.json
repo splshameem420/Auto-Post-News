@@ -188,7 +188,12 @@
             "AFGHANISTAN",
             "NUTRITION",
             "DIPLOMATIC RELATIONS",
-            "LOCAL INCIDENT"
+            "LOCAL INCIDENT",
+            "SECURITY & CRIME",
+            "HOSTAGE CRISIS",
+            "MEDICAL RESEARCH",
+            "FOREIGN AFFAIRS",
+            "BORDER SECURITY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -903,6 +908,26 @@
             {
                 "Name": "LOCAL INCIDENT",
                 "ID": 1947
+            },
+            {
+                "Name": "SECURITY & CRIME",
+                "ID": 1955
+            },
+            {
+                "Name": "HOSTAGE CRISIS",
+                "ID": 1960
+            },
+            {
+                "Name": "MEDICAL RESEARCH",
+                "ID": 1965
+            },
+            {
+                "Name": "FOREIGN AFFAIRS",
+                "ID": 1971
+            },
+            {
+                "Name": "BORDER SECURITY",
+                "ID": 1975
             }
         ]
     },

@@ -135,7 +135,9 @@
             "RELIGION POLICY",
             "TECHNOLOGY POLICY",
             "MIGRANT CRISIS",
-            "THEFT"
+            "THEFT",
+            "YEMEN CONFLICT",
+            "INTERNAL SECURITY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -650,6 +652,14 @@
             {
                 "Name": "THEFT",
                 "ID": 1943
+            },
+            {
+                "Name": "YEMEN CONFLICT",
+                "ID": 1954
+            },
+            {
+                "Name": "INTERNAL SECURITY",
+                "ID": 1964
             }
         ]
     },
@@ -1146,6 +1156,10 @@
             {
                 "Name": "AI",
                 "ID": 1620
+            },
+            {
+                "Name": "GADGETS",
+                "ID": 1949
             }
         ]
     },
