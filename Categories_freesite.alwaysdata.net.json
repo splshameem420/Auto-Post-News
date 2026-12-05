@@ -133,7 +133,9 @@
             "RESCUE",
             "GEOPOLITICAL CONFLICT",
             "RELIGION POLICY",
-            "TECHNOLOGY POLICY"
+            "TECHNOLOGY POLICY",
+            "MIGRANT CRISIS",
+            "THEFT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -640,6 +642,14 @@
             {
                 "Name": "TECHNOLOGY POLICY",
                 "ID": 1928
+            },
+            {
+                "Name": "MIGRANT CRISIS",
+                "ID": 1937
+            },
+            {
+                "Name": "THEFT",
+                "ID": 1943
             }
         ]
     },
@@ -1359,7 +1369,8 @@
             "LANGUAGE CULTURE",
             "SOCIAL SERVICE",
             "RURAL LIFE",
-            "SOCIAL WORK"
+            "SOCIAL WORK",
+            "FAMILY LIFE"
         ],
         "Sub Categories": [
             {
@@ -1385,6 +1396,10 @@
             {
                 "Name": "SOCIAL WORK",
                 "ID": 1739
+            },
+            {
+                "Name": "FAMILY LIFE",
+                "ID": 1932
             }
         ]
     },

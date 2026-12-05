@@ -185,7 +185,10 @@
             "AI CONTROVERSY",
             "CITY NEWS",
             "BORDER INCIDENT",
-            "AFGHANISTAN"
+            "AFGHANISTAN",
+            "NUTRITION",
+            "DIPLOMATIC RELATIONS",
+            "LOCAL INCIDENT"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -888,6 +891,18 @@
             {
                 "Name": "AFGHANISTAN",
                 "ID": 1930
+            },
+            {
+                "Name": "NUTRITION",
+                "ID": 1936
+            },
+            {
+                "Name": "DIPLOMATIC RELATIONS",
+                "ID": 1942
+            },
+            {
+                "Name": "LOCAL INCIDENT",
+                "ID": 1947
             }
         ]
     },
