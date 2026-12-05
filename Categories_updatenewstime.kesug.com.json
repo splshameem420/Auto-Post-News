@@ -193,7 +193,9 @@
             "HOSTAGE CRISIS",
             "MEDICAL RESEARCH",
             "FOREIGN AFFAIRS",
-            "BORDER SECURITY"
+            "BORDER SECURITY",
+            "LEBANON POLITICS",
+            "MILITARY CONFLICT"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -928,6 +930,14 @@
             {
                 "Name": "BORDER SECURITY",
                 "ID": 1975
+            },
+            {
+                "Name": "LEBANON POLITICS",
+                "ID": 1985
+            },
+            {
+                "Name": "MILITARY CONFLICT",
+                "ID": 1992
             }
         ]
     },

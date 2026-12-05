@@ -137,7 +137,10 @@
             "MIGRANT CRISIS",
             "THEFT",
             "YEMEN CONFLICT",
-            "INTERNAL SECURITY"
+            "INTERNAL SECURITY",
+            "WILDLIFE",
+            "PRESIDENTIAL ELECTION",
+            "MURDER TRIAL"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -660,6 +663,18 @@
             {
                 "Name": "INTERNAL SECURITY",
                 "ID": 1964
+            },
+            {
+                "Name": "WILDLIFE",
+                "ID": 1978
+            },
+            {
+                "Name": "PRESIDENTIAL ELECTION",
+                "ID": 1984
+            },
+            {
+                "Name": "MURDER TRIAL",
+                "ID": 1992
             }
         ]
     },
