@@ -195,7 +195,9 @@
             "FOREIGN AFFAIRS",
             "BORDER SECURITY",
             "LEBANON POLITICS",
-            "MILITARY CONFLICT"
+            "MILITARY CONFLICT",
+            "CHRISTMAS",
+            "SOCIAL WELFARE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -938,6 +940,14 @@
             {
                 "Name": "MILITARY CONFLICT",
                 "ID": 1992
+            },
+            {
+                "Name": "CHRISTMAS",
+                "ID": 2000
+            },
+            {
+                "Name": "SOCIAL WELFARE",
+                "ID": 2008
             }
         ]
     },

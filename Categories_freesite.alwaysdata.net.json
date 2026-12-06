@@ -140,7 +140,8 @@
             "INTERNAL SECURITY",
             "WILDLIFE",
             "PRESIDENTIAL ELECTION",
-            "MURDER TRIAL"
+            "MURDER TRIAL",
+            "VANDALISM"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -675,6 +676,10 @@
             {
                 "Name": "MURDER TRIAL",
                 "ID": 1992
+            },
+            {
+                "Name": "VANDALISM",
+                "ID": 2005
             }
         ]
     },
