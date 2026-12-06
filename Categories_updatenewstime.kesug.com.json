@@ -200,7 +200,9 @@
             "SOCIAL WELFARE",
             "CHILDREN CONFLICT",
             "REPATRIATION",
-            "MILITARY JUSTICE"
+            "MILITARY JUSTICE",
+            "ELECTION NEWS",
+            "NARCOTICS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -963,6 +965,14 @@
             {
                 "Name": "MILITARY JUSTICE",
                 "ID": 2032
+            },
+            {
+                "Name": "ELECTION NEWS",
+                "ID": 2048
+            },
+            {
+                "Name": "NARCOTICS",
+                "ID": 2052
             }
         ]
     },

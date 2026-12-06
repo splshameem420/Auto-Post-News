@@ -145,7 +145,11 @@
             "ISRAELI-PALESTINIAN CONFLICT",
             "APPOINTMENTS",
             "INSURGENCY",
-            "SECURITY AND POLITICS"
+            "SECURITY AND POLITICS",
+            "MIDDLE EAST DIPLOMACY",
+            "NATURAL DISASTER",
+            "POLICE BRIBERY",
+            "MUNICIPAL"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -700,6 +704,22 @@
             {
                 "Name": "SECURITY AND POLITICS",
                 "ID": 2043
+            },
+            {
+                "Name": "MIDDLE EAST DIPLOMACY",
+                "ID": 2049
+            },
+            {
+                "Name": "NATURAL DISASTER",
+                "ID": 2052
+            },
+            {
+                "Name": "POLICE BRIBERY",
+                "ID": 2055
+            },
+            {
+                "Name": "MUNICIPAL",
+                "ID": 2059
             }
         ]
     },
