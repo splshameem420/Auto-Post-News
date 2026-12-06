@@ -197,7 +197,10 @@
             "LEBANON POLITICS",
             "MILITARY CONFLICT",
             "CHRISTMAS",
-            "SOCIAL WELFARE"
+            "SOCIAL WELFARE",
+            "CHILDREN CONFLICT",
+            "REPATRIATION",
+            "MILITARY JUSTICE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -948,6 +951,18 @@
             {
                 "Name": "SOCIAL WELFARE",
                 "ID": 2008
+            },
+            {
+                "Name": "CHILDREN CONFLICT",
+                "ID": 2020
+            },
+            {
+                "Name": "REPATRIATION",
+                "ID": 2024
+            },
+            {
+                "Name": "MILITARY JUSTICE",
+                "ID": 2032
             }
         ]
     },

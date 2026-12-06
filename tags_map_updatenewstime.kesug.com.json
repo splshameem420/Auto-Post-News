@@ -6790,5 +6790,89 @@
     {
         "Tag Name": "ইমাম-মুয়াজ্জিন ভাতা",
         "ID": 2012
+    },
+    {
+        "Tag Name": "বন্দরবান",
+        "ID": 2013
+    },
+    {
+        "Tag Name": "রাঙামাটি",
+        "ID": 2014
+    },
+    {
+        "Tag Name": "ব্যাংক ডাকাতি",
+        "ID": 2015
+    },
+    {
+        "Tag Name": "Women’s World Cup",
+        "ID": 2016
+    },
+    {
+        "Tag Name": "England",
+        "ID": 2017
+    },
+    {
+        "Tag Name": "Iceland",
+        "ID": 2018
+    },
+    {
+        "Tag Name": "qualifiers",
+        "ID": 2019
+    },
+    {
+        "Tag Name": "children protection",
+        "ID": 2021
+    },
+    {
+        "Tag Name": "armed conflict",
+        "ID": 2022
+    },
+    {
+        "Tag Name": "peace",
+        "ID": 2023
+    },
+    {
+        "Tag Name": "গাজী মণ্ডল",
+        "ID": 2025
+    },
+    {
+        "Tag Name": "মৃতদেহ ফেরত",
+        "ID": 2026
+    },
+    {
+        "Tag Name": "ভারতীয় হাইকমিশন",
+        "ID": 2027
+    },
+    {
+        "Tag Name": "যশোর কারাগার",
+        "ID": 2028
+    },
+    {
+        "Tag Name": "জামায়াতে ইসলাম",
+        "ID": 2029
+    },
+    {
+        "Tag Name": "অতিরিক্ত সচিব শামসুল আলম",
+        "ID": 2030
+    },
+    {
+        "Tag Name": "উইকিপিডিয়া",
+        "ID": 2031
+    },
+    {
+        "Tag Name": "US military",
+        "ID": 2033
+    },
+    {
+        "Tag Name": "death penalty",
+        "ID": 2034
+    },
+    {
+        "Tag Name": "firing squad",
+        "ID": 2035
+    },
+    {
+        "Tag Name": "Nidal Hassan",
+        "ID": 2036
     }
 ]

@@ -141,7 +141,10 @@
             "WILDLIFE",
             "PRESIDENTIAL ELECTION",
             "MURDER TRIAL",
-            "VANDALISM"
+            "VANDALISM",
+            "ISRAELI-PALESTINIAN CONFLICT",
+            "APPOINTMENTS",
+            "INSURGENCY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -680,6 +683,18 @@
             {
                 "Name": "VANDALISM",
                 "ID": 2005
+            },
+            {
+                "Name": "ISRAELI-PALESTINIAN CONFLICT",
+                "ID": 2017
+            },
+            {
+                "Name": "APPOINTMENTS",
+                "ID": 2022
+            },
+            {
+                "Name": "INSURGENCY",
+                "ID": 2032
             }
         ]
     },
@@ -1404,7 +1419,8 @@
             "SOCIAL SERVICE",
             "RURAL LIFE",
             "SOCIAL WORK",
-            "FAMILY LIFE"
+            "FAMILY LIFE",
+            "COMMUNITY ORGANIZATION"
         ],
         "Sub Categories": [
             {
@@ -1434,6 +1450,10 @@
             {
                 "Name": "FAMILY LIFE",
                 "ID": 1932
+            },
+            {
+                "Name": "COMMUNITY ORGANIZATION",
+                "ID": 2011
             }
         ]
     },
