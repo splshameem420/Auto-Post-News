@@ -144,7 +144,8 @@
             "VANDALISM",
             "ISRAELI-PALESTINIAN CONFLICT",
             "APPOINTMENTS",
-            "INSURGENCY"
+            "INSURGENCY",
+            "SECURITY AND POLITICS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -695,6 +696,10 @@
             {
                 "Name": "INSURGENCY",
                 "ID": 2032
+            },
+            {
+                "Name": "SECURITY AND POLITICS",
+                "ID": 2043
             }
         ]
     },
@@ -729,7 +734,8 @@
             "MOBILE BANKING",
             "MARKET SURVEILLANCE",
             "FINANCE",
-            "GARMENT SECTOR"
+            "GARMENT SECTOR",
+            "EXPORT NEWS"
         ],
         "ID": 205,
         "Sub Categories": [
@@ -784,6 +790,10 @@
             {
                 "Name": "GARMENT SECTOR",
                 "ID": 1892
+            },
+            {
+                "Name": "EXPORT NEWS",
+                "ID": 2033
             }
         ]
     },
@@ -1217,7 +1227,8 @@
             "PADEL",
             "FOOTBALL GOVERNANCE",
             "FORMULA 1",
-            "ATHLETICS"
+            "ATHLETICS",
+            "WINTER SPORTS"
         ],
         "ID": 59,
         "Sub Categories": [
@@ -1256,6 +1267,10 @@
             {
                 "Name": "ATHLETICS",
                 "ID": 1815
+            },
+            {
+                "Name": "WINTER SPORTS",
+                "ID": 2039
             }
         ]
     },
