@@ -847,7 +847,8 @@
             "TOURIST NEWS",
             "REPRODUCTIVE HEALTH",
             "WEDDING CULTURE",
-            "OCCUPATIONAL SAFETY"
+            "OCCUPATIONAL SAFETY",
+            "GENETIC DISEASE"
         ],
         "ID": 106,
         "Sub Categories": [
@@ -906,6 +907,10 @@
             {
                 "Name": "OCCUPATIONAL SAFETY",
                 "ID": 1702
+            },
+            {
+                "Name": "GENETIC DISEASE",
+                "ID": 2064
             }
         ]
     },

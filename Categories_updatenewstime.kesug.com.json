@@ -202,7 +202,8 @@
             "REPATRIATION",
             "MILITARY JUSTICE",
             "ELECTION NEWS",
-            "NARCOTICS"
+            "NARCOTICS",
+            "ARCHITECTURE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -973,6 +974,10 @@
             {
                 "Name": "NARCOTICS",
                 "ID": 2052
+            },
+            {
+                "Name": "ARCHITECTURE",
+                "ID": 2069
             }
         ]
     },
@@ -1458,7 +1463,8 @@
             "TEA RESEARCH",
             "BOOK FAIR",
             "FESTIVAL",
-            "AGRO AWARD"
+            "AGRO AWARD",
+            "CLASSICAL MUSIC"
         ],
         "Sub Categories": [
             {
@@ -1500,6 +1506,10 @@
             {
                 "Name": "AGRO AWARD",
                 "ID": 1885
+            },
+            {
+                "Name": "CLASSICAL MUSIC",
+                "ID": 2060
             }
         ]
     },
