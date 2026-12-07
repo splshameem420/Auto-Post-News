@@ -149,7 +149,8 @@
             "MIDDLE EAST DIPLOMACY",
             "NATURAL DISASTER",
             "POLICE BRIBERY",
-            "MUNICIPAL"
+            "MUNICIPAL",
+            "CRIME AND POLITICS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -720,6 +721,10 @@
             {
                 "Name": "MUNICIPAL",
                 "ID": 2059
+            },
+            {
+                "Name": "CRIME AND POLITICS",
+                "ID": 2076
             }
         ]
     },
