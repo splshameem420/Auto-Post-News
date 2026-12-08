@@ -152,7 +152,8 @@
             "MUNICIPAL",
             "CRIME AND POLITICS",
             "SOCIAL ISSUES",
-            "DOMESTIC AFFAIRS"
+            "DOMESTIC AFFAIRS",
+            "WILDLIFE RESCUE"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -735,6 +736,10 @@
             {
                 "Name": "DOMESTIC AFFAIRS",
                 "ID": 2093
+            },
+            {
+                "Name": "WILDLIFE RESCUE",
+                "ID": 2105
             }
         ]
     },

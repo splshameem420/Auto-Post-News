@@ -205,7 +205,8 @@
             "NARCOTICS",
             "ARCHITECTURE",
             "ISLAMIC LAW",
-            "INDIAN POLITICS"
+            "INDIAN POLITICS",
+            "REGIONAL AFFAIRS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -988,6 +989,10 @@
             {
                 "Name": "INDIAN POLITICS",
                 "ID": 2083
+            },
+            {
+                "Name": "REGIONAL AFFAIRS",
+                "ID": 2096
             }
         ]
     },
