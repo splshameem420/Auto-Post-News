@@ -203,7 +203,9 @@
             "MILITARY JUSTICE",
             "ELECTION NEWS",
             "NARCOTICS",
-            "ARCHITECTURE"
+            "ARCHITECTURE",
+            "ISLAMIC LAW",
+            "INDIAN POLITICS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -978,6 +980,14 @@
             {
                 "Name": "ARCHITECTURE",
                 "ID": 2069
+            },
+            {
+                "Name": "ISLAMIC LAW",
+                "ID": 2074
+            },
+            {
+                "Name": "INDIAN POLITICS",
+                "ID": 2083
             }
         ]
     },

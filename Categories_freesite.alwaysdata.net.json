@@ -150,7 +150,9 @@
             "NATURAL DISASTER",
             "POLICE BRIBERY",
             "MUNICIPAL",
-            "CRIME AND POLITICS"
+            "CRIME AND POLITICS",
+            "SOCIAL ISSUES",
+            "DOMESTIC AFFAIRS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -725,6 +727,14 @@
             {
                 "Name": "CRIME AND POLITICS",
                 "ID": 2076
+            },
+            {
+                "Name": "SOCIAL ISSUES",
+                "ID": 2079
+            },
+            {
+                "Name": "DOMESTIC AFFAIRS",
+                "ID": 2093
             }
         ]
     },
@@ -1595,7 +1605,8 @@
             "WILDLIFE CONSERVATION",
             "WILDLIFE",
             "CLIMATE CHANGE",
-            "CLIMATE POLICY"
+            "CLIMATE POLICY",
+            "MARINE BIOLOGY"
         ],
         "Sub Categories": [
             {
@@ -1613,6 +1624,10 @@
             {
                 "Name": "CLIMATE POLICY",
                 "ID": 1467
+            },
+            {
+                "Name": "MARINE BIOLOGY",
+                "ID": 2084
             }
         ]
     },
