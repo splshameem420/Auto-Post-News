@@ -153,7 +153,9 @@
             "CRIME AND POLITICS",
             "SOCIAL ISSUES",
             "DOMESTIC AFFAIRS",
-            "WILDLIFE RESCUE"
+            "WILDLIFE RESCUE",
+            "NATIONAL AFFAIRS",
+            "GANG RAPE"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -740,6 +742,14 @@
             {
                 "Name": "WILDLIFE RESCUE",
                 "ID": 2105
+            },
+            {
+                "Name": "NATIONAL AFFAIRS",
+                "ID": 2131
+            },
+            {
+                "Name": "GANG RAPE",
+                "ID": 2136
             }
         ]
     },
@@ -869,7 +879,8 @@
             "WEDDING CULTURE",
             "OCCUPATIONAL SAFETY",
             "GENETIC DISEASE",
-            "SOCIAL SATIRE"
+            "SOCIAL SATIRE",
+            "MEDICAL NEWS"
         ],
         "ID": 106,
         "Sub Categories": [
@@ -936,6 +947,10 @@
             {
                 "Name": "SOCIAL SATIRE",
                 "ID": 2112
+            },
+            {
+                "Name": "MEDICAL NEWS",
+                "ID": 2123
             }
         ]
     },

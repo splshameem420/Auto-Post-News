@@ -206,7 +206,8 @@
             "ARCHITECTURE",
             "ISLAMIC LAW",
             "INDIAN POLITICS",
-            "REGIONAL AFFAIRS"
+            "REGIONAL AFFAIRS",
+            "DAILY NEWS ROUND-UP"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -993,6 +994,10 @@
             {
                 "Name": "REGIONAL AFFAIRS",
                 "ID": 2096
+            },
+            {
+                "Name": "DAILY NEWS ROUND-UP",
+                "ID": 2109
             }
         ]
     },
