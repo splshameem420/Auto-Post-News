@@ -7246,5 +7246,33 @@
     {
         "Tag Name": "SEC filing",
         "ID": 2137
+    },
+    {
+        "Tag Name": "ডিএমপি",
+        "ID": 2139
+    },
+    {
+        "Tag Name": "DMP",
+        "ID": 2140
+    },
+    {
+        "Tag Name": "বেলাল সাবারনেহ",
+        "ID": 2141
+    },
+    {
+        "Tag Name": "হুপিং কাশি",
+        "ID": 2143
+    },
+    {
+        "Tag Name": "ইপিআই",
+        "ID": 2144
+    },
+    {
+        "Tag Name": "আইইডিসিআর",
+        "ID": 2145
+    },
+    {
+        "Tag Name": "Whooping Cough",
+        "ID": 2146
     }
 ]

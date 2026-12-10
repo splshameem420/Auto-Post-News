@@ -209,7 +209,9 @@
             "REGIONAL AFFAIRS",
             "DAILY NEWS ROUND-UP",
             "DISABILITY RIGHTS",
-            "DRONE ATTACK"
+            "DRONE ATTACK",
+            "POLITICAL ARRESTS",
+            "INFECTIOUS DISEASE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1008,6 +1010,14 @@
             {
                 "Name": "DRONE ATTACK",
                 "ID": 2124
+            },
+            {
+                "Name": "POLITICAL ARRESTS",
+                "ID": 2138
+            },
+            {
+                "Name": "INFECTIOUS DISEASE",
+                "ID": 2142
             }
         ]
     },

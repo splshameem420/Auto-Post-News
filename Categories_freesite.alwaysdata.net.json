@@ -157,7 +157,9 @@
             "NATIONAL AFFAIRS",
             "GANG RAPE",
             "EBOLA OUTBREAK",
-            "BANGLADESH-INDIA RELATIONS"
+            "BANGLADESH-INDIA RELATIONS",
+            "UK NEWS",
+            "MOB VIOLENCE"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -760,6 +762,14 @@
             {
                 "Name": "BANGLADESH-INDIA RELATIONS",
                 "ID": 2153
+            },
+            {
+                "Name": "UK NEWS",
+                "ID": 2160
+            },
+            {
+                "Name": "MOB VIOLENCE",
+                "ID": 2164
             }
         ]
     },
