@@ -207,7 +207,9 @@
             "ISLAMIC LAW",
             "INDIAN POLITICS",
             "REGIONAL AFFAIRS",
-            "DAILY NEWS ROUND-UP"
+            "DAILY NEWS ROUND-UP",
+            "DISABILITY RIGHTS",
+            "DRONE ATTACK"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -998,6 +1000,14 @@
             {
                 "Name": "DAILY NEWS ROUND-UP",
                 "ID": 2109
+            },
+            {
+                "Name": "DISABILITY RIGHTS",
+                "ID": 2118
+            },
+            {
+                "Name": "DRONE ATTACK",
+                "ID": 2124
             }
         ]
     },
@@ -1255,7 +1265,8 @@
             "CLOUD SERVICES",
             "SOFTWARE OUTAGE",
             "ARTIFICIAL INTELLIGENCE",
-            "EXPORT CONTROL"
+            "EXPORT CONTROL",
+            "GAMING"
         ],
         "ID": 9,
         "Sub Categories": [
@@ -1290,6 +1301,10 @@
             {
                 "Name": "EXPORT CONTROL",
                 "ID": 1580
+            },
+            {
+                "Name": "GAMING",
+                "ID": 2129
             }
         ]
     },

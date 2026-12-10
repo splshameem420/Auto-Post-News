@@ -155,7 +155,9 @@
             "DOMESTIC AFFAIRS",
             "WILDLIFE RESCUE",
             "NATIONAL AFFAIRS",
-            "GANG RAPE"
+            "GANG RAPE",
+            "EBOLA OUTBREAK",
+            "BANGLADESH-INDIA RELATIONS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -750,6 +752,14 @@
             {
                 "Name": "GANG RAPE",
                 "ID": 2136
+            },
+            {
+                "Name": "EBOLA OUTBREAK",
+                "ID": 2145
+            },
+            {
+                "Name": "BANGLADESH-INDIA RELATIONS",
+                "ID": 2153
             }
         ]
     },
@@ -785,7 +795,8 @@
             "MARKET SURVEILLANCE",
             "FINANCE",
             "GARMENT SECTOR",
-            "EXPORT NEWS"
+            "EXPORT NEWS",
+            "CORPORATE GOVERNANCE"
         ],
         "ID": 205,
         "Sub Categories": [
@@ -844,6 +855,10 @@
             {
                 "Name": "EXPORT NEWS",
                 "ID": 2033
+            },
+            {
+                "Name": "CORPORATE GOVERNANCE",
+                "ID": 2150
             }
         ]
     },
