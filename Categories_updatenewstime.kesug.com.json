@@ -211,7 +211,9 @@
             "DISABILITY RIGHTS",
             "DRONE ATTACK",
             "POLITICAL ARRESTS",
-            "INFECTIOUS DISEASE"
+            "INFECTIOUS DISEASE",
+            "LATIN AMERICA",
+            "BILATERAL RELATIONS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1018,6 +1020,14 @@
             {
                 "Name": "INFECTIOUS DISEASE",
                 "ID": 2142
+            },
+            {
+                "Name": "LATIN AMERICA",
+                "ID": 2147
+            },
+            {
+                "Name": "BILATERAL RELATIONS",
+                "ID": 2160
             }
         ]
     },
@@ -1337,7 +1347,8 @@
             "EXTREME SPORTS",
             "CHESS",
             "WOMEN'S SOCCER",
-            "MOTOR RACING"
+            "MOTOR RACING",
+            "BOXING"
         ],
         "ID": 10,
         "Sub Categories": [
@@ -1376,6 +1387,10 @@
             {
                 "Name": "MOTOR RACING",
                 "ID": 1642
+            },
+            {
+                "Name": "BOXING",
+                "ID": 2150
             }
         ]
     },
@@ -1619,7 +1634,8 @@
             "MARINE ECOSYSTEM",
             "AIR POLLUTION",
             "WINTER WEATHER",
-            "CLIMATE CONFERENCE"
+            "CLIMATE CONFERENCE",
+            "WATER DISPUTE"
         ],
         "Sub Categories": [
             {
@@ -1649,6 +1665,10 @@
             {
                 "Name": "CLIMATE CONFERENCE",
                 "ID": 1549
+            },
+            {
+                "Name": "WATER DISPUTE",
+                "ID": 2156
             }
         ]
     },

@@ -806,7 +806,8 @@
             "FINANCE",
             "GARMENT SECTOR",
             "EXPORT NEWS",
-            "CORPORATE GOVERNANCE"
+            "CORPORATE GOVERNANCE",
+            "NATIONAL SAVINGS"
         ],
         "ID": 205,
         "Sub Categories": [
@@ -869,6 +870,10 @@
             {
                 "Name": "CORPORATE GOVERNANCE",
                 "ID": 2150
+            },
+            {
+                "Name": "NATIONAL SAVINGS",
+                "ID": 2178
             }
         ]
     },
@@ -1236,7 +1241,8 @@
             "SOFTWARE OUTAGE",
             "CYBER SECURITY",
             "PRIVACY",
-            "AI"
+            "AI",
+            "HARDWARE MARKET"
         ],
         "ID": 148,
         "Sub Categories": [
@@ -1295,6 +1301,10 @@
             {
                 "Name": "GADGETS",
                 "ID": 1949
+            },
+            {
+                "Name": "HARDWARE MARKET",
+                "ID": 2170
             }
         ]
     },
