@@ -213,7 +213,8 @@
             "POLITICAL ARRESTS",
             "INFECTIOUS DISEASE",
             "LATIN AMERICA",
-            "BILATERAL RELATIONS"
+            "BILATERAL RELATIONS",
+            "WATER DISPUTE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1028,6 +1029,10 @@
             {
                 "Name": "BILATERAL RELATIONS",
                 "ID": 2160
+            },
+            {
+                "Name": "WATER DISPUTE",
+                "ID": 2178
             }
         ]
     },
@@ -1465,7 +1470,8 @@
             "HOLLYWOOD",
             "DHALLYWOOD",
             "MOVIES AND FASHION",
-            "MUSIC HISTORY"
+            "MUSIC HISTORY",
+            "SHOWBIZ"
         ],
         "Sub Categories": [
             {
@@ -1507,6 +1513,10 @@
             {
                 "Name": "MUSIC HISTORY",
                 "ID": 1750
+            },
+            {
+                "Name": "SHOWBIZ",
+                "ID": 2164
             }
         ]
     },
