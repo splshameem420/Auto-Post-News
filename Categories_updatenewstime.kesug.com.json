@@ -214,7 +214,9 @@
             "INFECTIOUS DISEASE",
             "LATIN AMERICA",
             "BILATERAL RELATIONS",
-            "WATER DISPUTE"
+            "WATER DISPUTE",
+            "CYBERSECURITY",
+            "ACCIDENTS AND DISASTERS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1033,6 +1035,14 @@
             {
                 "Name": "WATER DISPUTE",
                 "ID": 2178
+            },
+            {
+                "Name": "CYBERSECURITY",
+                "ID": 2185
+            },
+            {
+                "Name": "ACCIDENTS AND DISASTERS",
+                "ID": 2195
             }
         ]
     },
@@ -1072,7 +1082,8 @@
             "MINING",
             "STOCK MARKET",
             "LABOR CRISIS",
-            "INTERNATIONAL TRADE"
+            "INTERNATIONAL TRADE",
+            "CRYPTOCURRENCY"
         ],
         "ID": 169,
         "Sub Categories": [
@@ -1147,6 +1158,10 @@
             {
                 "Name": "INTERNATIONAL TRADE",
                 "ID": 1660
+            },
+            {
+                "Name": "CRYPTOCURRENCY",
+                "ID": 2190
             }
         ]
     },

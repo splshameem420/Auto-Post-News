@@ -159,7 +159,9 @@
             "EBOLA OUTBREAK",
             "BANGLADESH-INDIA RELATIONS",
             "UK NEWS",
-            "MOB VIOLENCE"
+            "MOB VIOLENCE",
+            "CRIME AND JUSTICE",
+            "MILITARY NEWS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -770,6 +772,14 @@
             {
                 "Name": "MOB VIOLENCE",
                 "ID": 2164
+            },
+            {
+                "Name": "CRIME AND JUSTICE",
+                "ID": 2202
+            },
+            {
+                "Name": "MILITARY NEWS",
+                "ID": 2206
             }
         ]
     },
