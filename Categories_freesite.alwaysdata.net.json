@@ -162,7 +162,10 @@
             "MOB VIOLENCE",
             "CRIME AND JUSTICE",
             "MILITARY NEWS",
-            "MIDDLE EAST UNREST"
+            "MIDDLE EAST UNREST",
+            "STUDENT PROTEST",
+            "AVIATION ACCIDENT",
+            "NEWS ROUNDUP"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -785,6 +788,18 @@
             {
                 "Name": "MIDDLE EAST UNREST",
                 "ID": 2217
+            },
+            {
+                "Name": "STUDENT PROTEST",
+                "ID": 2225
+            },
+            {
+                "Name": "AVIATION ACCIDENT",
+                "ID": 2230
+            },
+            {
+                "Name": "NEWS ROUNDUP",
+                "ID": 2238
             }
         ]
     },

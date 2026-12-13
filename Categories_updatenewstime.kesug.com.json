@@ -218,7 +218,9 @@
             "CYBERSECURITY",
             "ACCIDENTS AND DISASTERS",
             "POLICE CORRUPTION",
-            "YEMEN CONFLICT"
+            "YEMEN CONFLICT",
+            "MARTYRED INTELLECTUALS DAY",
+            "INCIDENT AND CRIME"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1053,6 +1055,14 @@
             {
                 "Name": "YEMEN CONFLICT",
                 "ID": 2203
+            },
+            {
+                "Name": "MARTYRED INTELLECTUALS DAY",
+                "ID": 2210
+            },
+            {
+                "Name": "INCIDENT AND CRIME",
+                "ID": 2222
             }
         ]
     },
