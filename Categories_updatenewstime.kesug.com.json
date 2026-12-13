@@ -216,7 +216,9 @@
             "BILATERAL RELATIONS",
             "WATER DISPUTE",
             "CYBERSECURITY",
-            "ACCIDENTS AND DISASTERS"
+            "ACCIDENTS AND DISASTERS",
+            "POLICE CORRUPTION",
+            "YEMEN CONFLICT"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1043,6 +1045,14 @@
             {
                 "Name": "ACCIDENTS AND DISASTERS",
                 "ID": 2195
+            },
+            {
+                "Name": "POLICE CORRUPTION",
+                "ID": 2199
+            },
+            {
+                "Name": "YEMEN CONFLICT",
+                "ID": 2203
             }
         ]
     },
