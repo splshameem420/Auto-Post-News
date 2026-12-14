@@ -165,7 +165,11 @@
             "MIDDLE EAST UNREST",
             "STUDENT PROTEST",
             "AVIATION ACCIDENT",
-            "NEWS ROUNDUP"
+            "NEWS ROUNDUP",
+            "COMMEMORATION",
+            "GAZA CRISIS",
+            "ACCIDENT NEWS",
+            "LIBERATION WAR"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -800,6 +804,22 @@
             {
                 "Name": "NEWS ROUNDUP",
                 "ID": 2238
+            },
+            {
+                "Name": "COMMEMORATION",
+                "ID": 2242
+            },
+            {
+                "Name": "GAZA CRISIS",
+                "ID": 2244
+            },
+            {
+                "Name": "ACCIDENT NEWS",
+                "ID": 2247
+            },
+            {
+                "Name": "LIBERATION WAR",
+                "ID": 2251
             }
         ]
     },
