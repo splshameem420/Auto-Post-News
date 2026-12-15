@@ -169,7 +169,8 @@
             "COMMEMORATION",
             "GAZA CRISIS",
             "ACCIDENT NEWS",
-            "LIBERATION WAR"
+            "LIBERATION WAR",
+            "PHOTO GALLERY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -820,6 +821,10 @@
             {
                 "Name": "LIBERATION WAR",
                 "ID": 2251
+            },
+            {
+                "Name": "PHOTO GALLERY",
+                "ID": 2257
             }
         ]
     },
@@ -857,7 +862,8 @@
             "GARMENT SECTOR",
             "EXPORT NEWS",
             "CORPORATE GOVERNANCE",
-            "NATIONAL SAVINGS"
+            "NATIONAL SAVINGS",
+            "BILLIONAIRES"
         ],
         "ID": 205,
         "Sub Categories": [
@@ -924,6 +930,10 @@
             {
                 "Name": "NATIONAL SAVINGS",
                 "ID": 2178
+            },
+            {
+                "Name": "BILLIONAIRES",
+                "ID": 2267
             }
         ]
     },

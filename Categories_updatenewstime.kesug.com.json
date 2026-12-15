@@ -222,7 +222,10 @@
             "MARTYRED INTELLECTUALS DAY",
             "INCIDENT AND CRIME",
             "VICTORY DAY",
-            "EARTHQUAKE"
+            "EARTHQUAKE",
+            "LOCAL CRIME",
+            "NEWS ROUNDUP",
+            "AUTOMOTIVE HISTORY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1073,6 +1076,18 @@
             {
                 "Name": "EARTHQUAKE",
                 "ID": 2235
+            },
+            {
+                "Name": "LOCAL CRIME",
+                "ID": 2242
+            },
+            {
+                "Name": "NEWS ROUNDUP",
+                "ID": 2252
+            },
+            {
+                "Name": "AUTOMOTIVE HISTORY",
+                "ID": 2255
             }
         ]
     },
