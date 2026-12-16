@@ -226,7 +226,9 @@
             "LOCAL CRIME",
             "NEWS ROUNDUP",
             "AUTOMOTIVE HISTORY",
-            "LIBERATION WAR 1971"
+            "LIBERATION WAR 1971",
+            "PRISON CONDITIONS",
+            "PROTEST AND UNREST"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1093,6 +1095,14 @@
             {
                 "Name": "LIBERATION WAR 1971",
                 "ID": 2270
+            },
+            {
+                "Name": "PRISON CONDITIONS",
+                "ID": 2276
+            },
+            {
+                "Name": "PROTEST AND UNREST",
+                "ID": 2280
             }
         ]
     },
@@ -1133,7 +1143,8 @@
             "STOCK MARKET",
             "LABOR CRISIS",
             "INTERNATIONAL TRADE",
-            "CRYPTOCURRENCY"
+            "CRYPTOCURRENCY",
+            "GOLD MARKET"
         ],
         "ID": 169,
         "Sub Categories": [
@@ -1212,6 +1223,10 @@
             {
                 "Name": "CRYPTOCURRENCY",
                 "ID": 2190
+            },
+            {
+                "Name": "GOLD MARKET",
+                "ID": 2283
             }
         ]
     },
@@ -1710,7 +1725,8 @@
             "AIR POLLUTION",
             "WINTER WEATHER",
             "CLIMATE CONFERENCE",
-            "WATER DISPUTE"
+            "WATER DISPUTE",
+            "WILDLIFE CONSERVATION"
         ],
         "Sub Categories": [
             {
@@ -1744,6 +1760,10 @@
             {
                 "Name": "WATER DISPUTE",
                 "ID": 2156
+            },
+            {
+                "Name": "WILDLIFE CONSERVATION",
+                "ID": 2289
             }
         ]
     },
