@@ -1104,7 +1104,8 @@
             "MYANMAR",
             "CORRUPTION",
             "TEXTBOOK DISTRIBUTION",
-            "HIGHER EDUCATION"
+            "HIGHER EDUCATION",
+            "CULTURAL FESTIVAL"
         ],
         "ID": 21,
         "Sub Categories": [
@@ -1275,6 +1276,10 @@
             {
                 "Name": "HIGHER EDUCATION",
                 "ID": 1637
+            },
+            {
+                "Name": "CULTURAL FESTIVAL",
+                "ID": 2274
             }
         ]
     },

@@ -225,7 +225,8 @@
             "EARTHQUAKE",
             "LOCAL CRIME",
             "NEWS ROUNDUP",
-            "AUTOMOTIVE HISTORY"
+            "AUTOMOTIVE HISTORY",
+            "LIBERATION WAR 1971"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1088,6 +1089,10 @@
             {
                 "Name": "AUTOMOTIVE HISTORY",
                 "ID": 2255
+            },
+            {
+                "Name": "LIBERATION WAR 1971",
+                "ID": 2270
             }
         ]
     },
