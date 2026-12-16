@@ -228,7 +228,8 @@
             "AUTOMOTIVE HISTORY",
             "LIBERATION WAR 1971",
             "PRISON CONDITIONS",
-            "PROTEST AND UNREST"
+            "PROTEST AND UNREST",
+            "EXTORTION & KIDNAPPING"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1103,6 +1104,10 @@
             {
                 "Name": "PROTEST AND UNREST",
                 "ID": 2280
+            },
+            {
+                "Name": "EXTORTION & KIDNAPPING",
+                "ID": 2295
             }
         ]
     },
@@ -1371,7 +1376,8 @@
             "SOFTWARE OUTAGE",
             "ARTIFICIAL INTELLIGENCE",
             "EXPORT CONTROL",
-            "GAMING"
+            "GAMING",
+            "AI REGULATION"
         ],
         "ID": 9,
         "Sub Categories": [
@@ -1410,6 +1416,10 @@
             {
                 "Name": "GAMING",
                 "ID": 2129
+            },
+            {
+                "Name": "AI REGULATION",
+                "ID": 2300
             }
         ]
     },

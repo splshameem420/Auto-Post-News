@@ -170,7 +170,8 @@
             "GAZA CRISIS",
             "ACCIDENT NEWS",
             "LIBERATION WAR",
-            "PHOTO GALLERY"
+            "PHOTO GALLERY",
+            "MILITARY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -825,6 +826,10 @@
             {
                 "Name": "PHOTO GALLERY",
                 "ID": 2257
+            },
+            {
+                "Name": "MILITARY",
+                "ID": 2297
             }
         ]
     },
