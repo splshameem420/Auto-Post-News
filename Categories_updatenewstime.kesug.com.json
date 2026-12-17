@@ -230,7 +230,10 @@
             "PRISON CONDITIONS",
             "PROTEST AND UNREST",
             "EXTORTION & KIDNAPPING",
-            "CRIME & JUSTICE"
+            "CRIME & JUSTICE",
+            "SECURITY NEWS",
+            "PHILIPPINES POLITICS",
+            "WILDLIFE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1113,6 +1116,18 @@
             {
                 "Name": "CRIME & JUSTICE",
                 "ID": 2312
+            },
+            {
+                "Name": "SECURITY NEWS",
+                "ID": 2322
+            },
+            {
+                "Name": "PHILIPPINES POLITICS",
+                "ID": 2325
+            },
+            {
+                "Name": "WILDLIFE",
+                "ID": 2332
             }
         ]
     },

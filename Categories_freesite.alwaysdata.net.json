@@ -986,7 +986,8 @@
             "GENETIC DISEASE",
             "SOCIAL SATIRE",
             "MEDICAL NEWS",
-            "WATER AND SANITATION"
+            "WATER AND SANITATION",
+            "HEALTHCARE REFORM"
         ],
         "ID": 106,
         "Sub Categories": [
@@ -1061,6 +1062,10 @@
             {
                 "Name": "WATER AND SANITATION",
                 "ID": 2302
+            },
+            {
+                "Name": "HEALTHCARE REFORM",
+                "ID": 2320
             }
         ]
     },
