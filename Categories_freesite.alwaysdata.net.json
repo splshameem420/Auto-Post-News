@@ -172,7 +172,10 @@
             "LIBERATION WAR",
             "PHOTO GALLERY",
             "MILITARY",
-            "UNITED NATIONS"
+            "UNITED NATIONS",
+            "REGIONAL POLITICS",
+            "TRADE",
+            "COAL MINE ACCIDENT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -835,6 +838,18 @@
             {
                 "Name": "UNITED NATIONS",
                 "ID": 2312
+            },
+            {
+                "Name": "REGIONAL POLITICS",
+                "ID": 2330
+            },
+            {
+                "Name": "TRADE",
+                "ID": 2336
+            },
+            {
+                "Name": "COAL MINE ACCIDENT",
+                "ID": 2341
             }
         ]
     },

@@ -233,7 +233,8 @@
             "CRIME & JUSTICE",
             "SECURITY NEWS",
             "PHILIPPINES POLITICS",
-            "WILDLIFE"
+            "WILDLIFE",
+            "MIDDLE EAST SECURITY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1128,6 +1129,10 @@
             {
                 "Name": "WILDLIFE",
                 "ID": 2332
+            },
+            {
+                "Name": "MIDDLE EAST SECURITY",
+                "ID": 2343
             }
         ]
     },
@@ -1581,7 +1586,8 @@
             "DHALLYWOOD",
             "MOVIES AND FASHION",
             "MUSIC HISTORY",
-            "SHOWBIZ"
+            "SHOWBIZ",
+            "CELEBRITY NEWS"
         ],
         "Sub Categories": [
             {
@@ -1627,6 +1633,10 @@
             {
                 "Name": "SHOWBIZ",
                 "ID": 2164
+            },
+            {
+                "Name": "CELEBRITY NEWS",
+                "ID": 2338
             }
         ]
     },
