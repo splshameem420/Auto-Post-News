@@ -1597,7 +1597,8 @@
             "MOVIES AND FASHION",
             "MUSIC HISTORY",
             "SHOWBIZ",
-            "CELEBRITY NEWS"
+            "CELEBRITY NEWS",
+            "FILM AWARDS"
         ],
         "Sub Categories": [
             {
@@ -1647,6 +1648,10 @@
             {
                 "Name": "CELEBRITY NEWS",
                 "ID": 2338
+            },
+            {
+                "Name": "FILM AWARDS",
+                "ID": 2363
             }
         ]
     },

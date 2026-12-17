@@ -175,7 +175,9 @@
             "UNITED NATIONS",
             "REGIONAL POLITICS",
             "TRADE",
-            "COAL MINE ACCIDENT"
+            "COAL MINE ACCIDENT",
+            "CYBERSECURITY",
+            "US LEGISLATION"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -850,6 +852,14 @@
             {
                 "Name": "COAL MINE ACCIDENT",
                 "ID": 2341
+            },
+            {
+                "Name": "CYBERSECURITY",
+                "ID": 2352
+            },
+            {
+                "Name": "US LEGISLATION",
+                "ID": 2357
             }
         ]
     },
