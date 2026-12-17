@@ -234,7 +234,9 @@
             "SECURITY NEWS",
             "PHILIPPINES POLITICS",
             "WILDLIFE",
-            "MIDDLE EAST SECURITY"
+            "MIDDLE EAST SECURITY",
+            "HEALTHCARE NEGLIGENCE",
+            "UN POLITICS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1133,6 +1135,14 @@
             {
                 "Name": "MIDDLE EAST SECURITY",
                 "ID": 2343
+            },
+            {
+                "Name": "HEALTHCARE NEGLIGENCE",
+                "ID": 2349
+            },
+            {
+                "Name": "UN POLITICS",
+                "ID": 2357
             }
         ]
     },
