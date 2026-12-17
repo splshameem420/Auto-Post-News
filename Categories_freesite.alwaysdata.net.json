@@ -171,7 +171,8 @@
             "ACCIDENT NEWS",
             "LIBERATION WAR",
             "PHOTO GALLERY",
-            "MILITARY"
+            "MILITARY",
+            "UNITED NATIONS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -830,6 +831,10 @@
             {
                 "Name": "MILITARY",
                 "ID": 2297
+            },
+            {
+                "Name": "UNITED NATIONS",
+                "ID": 2312
             }
         ]
     },
@@ -868,7 +873,8 @@
             "EXPORT NEWS",
             "CORPORATE GOVERNANCE",
             "NATIONAL SAVINGS",
-            "BILLIONAIRES"
+            "BILLIONAIRES",
+            "ENTREPRENEURSHIP"
         ],
         "ID": 205,
         "Sub Categories": [
@@ -939,6 +945,10 @@
             {
                 "Name": "BILLIONAIRES",
                 "ID": 2267
+            },
+            {
+                "Name": "ENTREPRENEURSHIP",
+                "ID": 2306
             }
         ]
     },
@@ -975,7 +985,8 @@
             "OCCUPATIONAL SAFETY",
             "GENETIC DISEASE",
             "SOCIAL SATIRE",
-            "MEDICAL NEWS"
+            "MEDICAL NEWS",
+            "WATER AND SANITATION"
         ],
         "ID": 106,
         "Sub Categories": [
@@ -1046,6 +1057,10 @@
             {
                 "Name": "MEDICAL NEWS",
                 "ID": 2123
+            },
+            {
+                "Name": "WATER AND SANITATION",
+                "ID": 2302
             }
         ]
     },

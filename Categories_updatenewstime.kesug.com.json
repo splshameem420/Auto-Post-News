@@ -229,7 +229,8 @@
             "LIBERATION WAR 1971",
             "PRISON CONDITIONS",
             "PROTEST AND UNREST",
-            "EXTORTION & KIDNAPPING"
+            "EXTORTION & KIDNAPPING",
+            "CRIME & JUSTICE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1108,6 +1109,10 @@
             {
                 "Name": "EXTORTION & KIDNAPPING",
                 "ID": 2295
+            },
+            {
+                "Name": "CRIME & JUSTICE",
+                "ID": 2312
             }
         ]
     },
@@ -1736,7 +1741,8 @@
             "WINTER WEATHER",
             "CLIMATE CONFERENCE",
             "WATER DISPUTE",
-            "WILDLIFE CONSERVATION"
+            "WILDLIFE CONSERVATION",
+            "ILLEGAL SOIL CUTTING"
         ],
         "Sub Categories": [
             {
@@ -1774,6 +1780,10 @@
             {
                 "Name": "WILDLIFE CONSERVATION",
                 "ID": 2289
+            },
+            {
+                "Name": "ILLEGAL SOIL CUTTING",
+                "ID": 2307
             }
         ]
     },

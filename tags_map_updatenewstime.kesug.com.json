@@ -7846,5 +7846,57 @@
     {
         "Tag Name": "নাসীরুদ্দীন পাটওয়ারী",
         "ID": 2306
+    },
+    {
+        "Tag Name": "চৌদ্দগ্রাম",
+        "ID": 2308
+    },
+    {
+        "Tag Name": "ঢাকা চট্টগ্রাম মহাসড়ক",
+        "ID": 2309
+    },
+    {
+        "Tag Name": "অবৈধ মাটি কাটা",
+        "ID": 2310
+    },
+    {
+        "Tag Name": "পরিবেশ বিপর্যয়",
+        "ID": 2311
+    },
+    {
+        "Tag Name": "টমি রবিনসন",
+        "ID": 2313
+    },
+    {
+        "Tag Name": "Tommy Robinson",
+        "ID": 2314
+    },
+    {
+        "Tag Name": "UK Riots 2024",
+        "ID": 2315
+    },
+    {
+        "Tag Name": "Journalist Harassment",
+        "ID": 2316
+    },
+    {
+        "Tag Name": "Baghdad",
+        "ID": 2317
+    },
+    {
+        "Tag Name": "Kataib Hezbollah",
+        "ID": 2318
+    },
+    {
+        "Tag Name": "PMF",
+        "ID": 2319
+    },
+    {
+        "Tag Name": "Chevron",
+        "ID": 2320
+    },
+    {
+        "Tag Name": "ExxonMobil",
+        "ID": 2321
     }
 ]
