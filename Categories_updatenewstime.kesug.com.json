@@ -245,7 +245,8 @@
             "EBOLA OUTBREAK",
             "DEFENSE NEWS",
             "COLONIAL HERITAGE",
-            "CONSTITUTIONAL REFORM"
+            "CONSTITUTIONAL REFORM",
+            "US-CUBA RELATIONS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1188,6 +1189,10 @@
             {
                 "Name": "CONSTITUTIONAL REFORM",
                 "ID": 2424
+            },
+            {
+                "Name": "US-CUBA RELATIONS",
+                "ID": 2435
             }
         ]
     },
