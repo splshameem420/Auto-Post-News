@@ -178,7 +178,9 @@
             "COAL MINE ACCIDENT",
             "CYBERSECURITY",
             "US LEGISLATION",
-            "PRESS FREEDOM"
+            "PRESS FREEDOM",
+            "LOCAL POLITICS",
+            "MINING ACCIDENT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -865,6 +867,14 @@
             {
                 "Name": "PRESS FREEDOM",
                 "ID": 2383
+            },
+            {
+                "Name": "LOCAL POLITICS",
+                "ID": 2394
+            },
+            {
+                "Name": "MINING ACCIDENT",
+                "ID": 2397
             }
         ]
     },

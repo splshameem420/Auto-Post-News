@@ -240,7 +240,11 @@
             "JUVENILE JUSTICE",
             "INVESTIGATION",
             "RELIGION AND SOCIETY",
-            "US DEMOGRAPHY"
+            "US DEMOGRAPHY",
+            "DEFENSE AND SECURITY",
+            "EBOLA OUTBREAK",
+            "DEFENSE NEWS",
+            "COLONIAL HERITAGE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1163,6 +1167,22 @@
             {
                 "Name": "US DEMOGRAPHY",
                 "ID": 2401
+            },
+            {
+                "Name": "DEFENSE AND SECURITY",
+                "ID": 2404
+            },
+            {
+                "Name": "EBOLA OUTBREAK",
+                "ID": 2406
+            },
+            {
+                "Name": "DEFENSE NEWS",
+                "ID": 2409
+            },
+            {
+                "Name": "COLONIAL HERITAGE",
+                "ID": 2414
             }
         ]
     },
