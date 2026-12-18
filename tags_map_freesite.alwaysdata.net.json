@@ -7946,5 +7946,61 @@
     {
         "Tag Name": "legislation",
         "ID": 2360
+    },
+    {
+        "Tag Name": "রিফ্রেশ রেট",
+        "ID": 2362
+    },
+    {
+        "Tag Name": "মনিটর",
+        "ID": 2363
+    },
+    {
+        "Tag Name": "গেমিং",
+        "ID": 2364
+    },
+    {
+        "Tag Name": "ফ্রেম রেট",
+        "ID": 2365
+    },
+    {
+        "Tag Name": "স্ক্রিন টিয়ারিং",
+        "ID": 2366
+    },
+    {
+        "Tag Name": "landslide",
+        "ID": 2367
+    },
+    {
+        "Tag Name": "Huancavelica",
+        "ID": 2368
+    },
+    {
+        "Tag Name": "casualties",
+        "ID": 2369
+    },
+    {
+        "Tag Name": "CSIS",
+        "ID": 2370
+    },
+    {
+        "Tag Name": "টরন্টো শুটিং",
+        "ID": 2371
+    },
+    {
+        "Tag Name": "আন্তর্জাতিক নিরাপত্তা",
+        "ID": 2372
+    },
+    {
+        "Tag Name": "বিদেশি শ্রমিক",
+        "ID": 2373
+    },
+    {
+        "Tag Name": "কর্মসংস্থান",
+        "ID": 2374
+    },
+    {
+        "Tag Name": "বিএমইটি",
+        "ID": 2375
     }
 ]

@@ -236,7 +236,9 @@
             "WILDLIFE",
             "MIDDLE EAST SECURITY",
             "HEALTHCARE NEGLIGENCE",
-            "UN POLITICS"
+            "UN POLITICS",
+            "JUVENILE JUSTICE",
+            "INVESTIGATION"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1143,6 +1145,14 @@
             {
                 "Name": "UN POLITICS",
                 "ID": 2357
+            },
+            {
+                "Name": "JUVENILE JUSTICE",
+                "ID": 2372
+            },
+            {
+                "Name": "INVESTIGATION",
+                "ID": 2379
             }
         ]
     },
@@ -1184,7 +1194,8 @@
             "LABOR CRISIS",
             "INTERNATIONAL TRADE",
             "CRYPTOCURRENCY",
-            "GOLD MARKET"
+            "GOLD MARKET",
+            "BANKING"
         ],
         "ID": 169,
         "Sub Categories": [
@@ -1267,6 +1278,10 @@
             {
                 "Name": "GOLD MARKET",
                 "ID": 2283
+            },
+            {
+                "Name": "BANKING",
+                "ID": 2367
             }
         ]
     },
