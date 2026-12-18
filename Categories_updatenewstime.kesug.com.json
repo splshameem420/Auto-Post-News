@@ -238,7 +238,9 @@
             "HEALTHCARE NEGLIGENCE",
             "UN POLITICS",
             "JUVENILE JUSTICE",
-            "INVESTIGATION"
+            "INVESTIGATION",
+            "RELIGION AND SOCIETY",
+            "US DEMOGRAPHY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1153,6 +1155,14 @@
             {
                 "Name": "INVESTIGATION",
                 "ID": 2379
+            },
+            {
+                "Name": "RELIGION AND SOCIETY",
+                "ID": 2389
+            },
+            {
+                "Name": "US DEMOGRAPHY",
+                "ID": 2401
             }
         ]
     },
@@ -1195,7 +1205,8 @@
             "INTERNATIONAL TRADE",
             "CRYPTOCURRENCY",
             "GOLD MARKET",
-            "BANKING"
+            "BANKING",
+            "INTEREST RATES"
         ],
         "ID": 169,
         "Sub Categories": [
@@ -1282,6 +1293,10 @@
             {
                 "Name": "BANKING",
                 "ID": 2367
+            },
+            {
+                "Name": "INTEREST RATES",
+                "ID": 2395
             }
         ]
     },
@@ -1684,7 +1699,8 @@
             "BOOK FAIR",
             "FESTIVAL",
             "AGRO AWARD",
-            "CLASSICAL MUSIC"
+            "CLASSICAL MUSIC",
+            "BOOK FESTIVAL"
         ],
         "Sub Categories": [
             {
@@ -1730,6 +1746,10 @@
             {
                 "Name": "CLASSICAL MUSIC",
                 "ID": 2060
+            },
+            {
+                "Name": "BOOK FESTIVAL",
+                "ID": 2385
             }
         ]
     },

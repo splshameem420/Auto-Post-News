@@ -177,7 +177,8 @@
             "TRADE",
             "COAL MINE ACCIDENT",
             "CYBERSECURITY",
-            "US LEGISLATION"
+            "US LEGISLATION",
+            "PRESS FREEDOM"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -860,6 +861,10 @@
             {
                 "Name": "US LEGISLATION",
                 "ID": 2357
+            },
+            {
+                "Name": "PRESS FREEDOM",
+                "ID": 2383
             }
         ]
     },
