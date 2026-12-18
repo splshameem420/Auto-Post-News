@@ -244,7 +244,8 @@
             "DEFENSE AND SECURITY",
             "EBOLA OUTBREAK",
             "DEFENSE NEWS",
-            "COLONIAL HERITAGE"
+            "COLONIAL HERITAGE",
+            "CONSTITUTIONAL REFORM"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1183,6 +1184,10 @@
             {
                 "Name": "COLONIAL HERITAGE",
                 "ID": 2414
+            },
+            {
+                "Name": "CONSTITUTIONAL REFORM",
+                "ID": 2424
             }
         ]
     },
@@ -1780,7 +1785,8 @@
             "SOCIAL WELFARE",
             "ROAD SAFETY",
             "READING HABITS",
-            "RELIGION"
+            "RELIGION",
+            "AWARDS"
         ],
         "Sub Categories": [
             {
@@ -1798,6 +1804,10 @@
             {
                 "Name": "RELIGION",
                 "ID": 1901
+            },
+            {
+                "Name": "AWARDS",
+                "ID": 2419
             }
         ]
     },
