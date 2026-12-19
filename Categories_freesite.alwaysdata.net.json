@@ -1754,7 +1754,8 @@
             "CELEBRITY GOSSIP",
             "SOCIAL MEDIA",
             "BOLLYWOOD NEWS",
-            "MOVIES"
+            "MOVIES",
+            "FILM"
         ],
         "Sub Categories": [
             {
@@ -1812,6 +1813,10 @@
             {
                 "Name": "MOVIES",
                 "ID": 2416
+            },
+            {
+                "Name": "FILM",
+                "ID": 2455
             }
         ]
     },

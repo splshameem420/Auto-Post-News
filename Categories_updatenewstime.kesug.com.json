@@ -249,7 +249,8 @@
             "US-CUBA RELATIONS",
             "AFTERLIFE",
             "US IMMIGRATION",
-            "KIDNAPPING"
+            "KIDNAPPING",
+            "LOCAL NEWS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1208,6 +1209,10 @@
             {
                 "Name": "KIDNAPPING",
                 "ID": 2470
+            },
+            {
+                "Name": "LOCAL NEWS",
+                "ID": 2473
             }
         ]
     },
