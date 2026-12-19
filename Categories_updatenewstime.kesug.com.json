@@ -248,7 +248,8 @@
             "CONSTITUTIONAL REFORM",
             "US-CUBA RELATIONS",
             "AFTERLIFE",
-            "US IMMIGRATION"
+            "US IMMIGRATION",
+            "KIDNAPPING"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1203,6 +1204,10 @@
             {
                 "Name": "US IMMIGRATION",
                 "ID": 2460
+            },
+            {
+                "Name": "KIDNAPPING",
+                "ID": 2470
             }
         ]
     },

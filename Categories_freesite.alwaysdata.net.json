@@ -1586,7 +1586,8 @@
         "Filter": [
             "LABOR MIGRATION",
             "LABOUR WAGES",
-            "TRADE"
+            "TRADE",
+            "AGRI MARKET"
         ],
         "Sub Categories": [
             {
@@ -1600,6 +1601,10 @@
             {
                 "Name": "TRADE",
                 "ID": 1273
+            },
+            {
+                "Name": "AGRI MARKET",
+                "ID": 2448
             }
         ]
     },
