@@ -247,7 +247,8 @@
             "COLONIAL HERITAGE",
             "CONSTITUTIONAL REFORM",
             "US-CUBA RELATIONS",
-            "AFTERLIFE"
+            "AFTERLIFE",
+            "US IMMIGRATION"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1198,6 +1199,10 @@
             {
                 "Name": "AFTERLIFE",
                 "ID": 2438
+            },
+            {
+                "Name": "US IMMIGRATION",
+                "ID": 2460
             }
         ]
     },
@@ -1663,7 +1668,8 @@
             "MUSIC HISTORY",
             "SHOWBIZ",
             "CELEBRITY NEWS",
-            "FILM AWARDS"
+            "FILM AWARDS",
+            "FILM FESTIVAL"
         ],
         "Sub Categories": [
             {
@@ -1717,6 +1723,10 @@
             {
                 "Name": "FILM AWARDS",
                 "ID": 2363
+            },
+            {
+                "Name": "FILM FESTIVAL",
+                "ID": 2450
             }
         ]
     },

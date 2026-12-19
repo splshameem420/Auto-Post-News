@@ -183,7 +183,9 @@
             "MINING ACCIDENT",
             "UN LEADERSHIP",
             "IMPEACHMENT",
-            "HOUSING"
+            "HOUSING",
+            "MILITARY CRIME",
+            "POLITICAL CLASH"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -890,6 +892,14 @@
             {
                 "Name": "HOUSING",
                 "ID": 2430
+            },
+            {
+                "Name": "MILITARY CRIME",
+                "ID": 2434
+            },
+            {
+                "Name": "POLITICAL CLASH",
+                "ID": 2439
             }
         ]
     },
