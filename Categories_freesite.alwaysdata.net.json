@@ -185,7 +185,8 @@
             "IMPEACHMENT",
             "HOUSING",
             "MILITARY CRIME",
-            "POLITICAL CLASH"
+            "POLITICAL CLASH",
+            "POLICE CRACKDOWN"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -900,6 +901,10 @@
             {
                 "Name": "POLITICAL CLASH",
                 "ID": 2439
+            },
+            {
+                "Name": "POLICE CRACKDOWN",
+                "ID": 2460
             }
         ]
     },

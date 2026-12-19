@@ -250,7 +250,8 @@
             "AFTERLIFE",
             "US IMMIGRATION",
             "KIDNAPPING",
-            "LOCAL NEWS"
+            "LOCAL NEWS",
+            "THEFT"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1213,6 +1214,10 @@
             {
                 "Name": "LOCAL NEWS",
                 "ID": 2473
+            },
+            {
+                "Name": "THEFT",
+                "ID": 2491
             }
         ]
     },
@@ -1755,7 +1760,8 @@
             "FESTIVAL",
             "AGRO AWARD",
             "CLASSICAL MUSIC",
-            "BOOK FESTIVAL"
+            "BOOK FESTIVAL",
+            "ART EXHIBITION"
         ],
         "Sub Categories": [
             {
@@ -1805,6 +1811,10 @@
             {
                 "Name": "BOOK FESTIVAL",
                 "ID": 2385
+            },
+            {
+                "Name": "ART EXHIBITION",
+                "ID": 2484
             }
         ]
     },
