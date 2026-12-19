@@ -180,7 +180,10 @@
             "US LEGISLATION",
             "PRESS FREEDOM",
             "LOCAL POLITICS",
-            "MINING ACCIDENT"
+            "MINING ACCIDENT",
+            "UN LEADERSHIP",
+            "IMPEACHMENT",
+            "HOUSING"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -875,6 +878,18 @@
             {
                 "Name": "MINING ACCIDENT",
                 "ID": 2397
+            },
+            {
+                "Name": "UN LEADERSHIP",
+                "ID": 2421
+            },
+            {
+                "Name": "IMPEACHMENT",
+                "ID": 2426
+            },
+            {
+                "Name": "HOUSING",
+                "ID": 2430
             }
         ]
     },
@@ -1723,7 +1738,8 @@
             "BANGLA DRAMA",
             "CELEBRITY GOSSIP",
             "SOCIAL MEDIA",
-            "BOLLYWOOD NEWS"
+            "BOLLYWOOD NEWS",
+            "MOVIES"
         ],
         "Sub Categories": [
             {
@@ -1777,6 +1793,10 @@
             {
                 "Name": "BOLLYWOOD NEWS",
                 "ID": 1554
+            },
+            {
+                "Name": "MOVIES",
+                "ID": 2416
             }
         ]
     },

@@ -246,7 +246,8 @@
             "DEFENSE NEWS",
             "COLONIAL HERITAGE",
             "CONSTITUTIONAL REFORM",
-            "US-CUBA RELATIONS"
+            "US-CUBA RELATIONS",
+            "AFTERLIFE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1193,6 +1194,10 @@
             {
                 "Name": "US-CUBA RELATIONS",
                 "ID": 2435
+            },
+            {
+                "Name": "AFTERLIFE",
+                "ID": 2438
             }
         ]
     },
