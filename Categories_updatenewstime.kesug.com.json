@@ -252,7 +252,8 @@
             "KIDNAPPING",
             "LOCAL NEWS",
             "THEFT",
-            "CRIME AND JUSTICE"
+            "CRIME AND JUSTICE",
+            "CURRICULUM"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1223,6 +1224,10 @@
             {
                 "Name": "CRIME AND JUSTICE",
                 "ID": 307
+            },
+            {
+                "Name": "CURRICULUM",
+                "ID": 2505
             }
         ]
     },

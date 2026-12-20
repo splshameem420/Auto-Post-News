@@ -1205,7 +1205,8 @@
             "CORRUPTION",
             "TEXTBOOK DISTRIBUTION",
             "HIGHER EDUCATION",
-            "CULTURAL FESTIVAL"
+            "CULTURAL FESTIVAL",
+            "MEDICAL ADMISSION"
         ],
         "ID": 21,
         "Sub Categories": [
@@ -1380,6 +1381,10 @@
             {
                 "Name": "CULTURAL FESTIVAL",
                 "ID": 2274
+            },
+            {
+                "Name": "MEDICAL ADMISSION",
+                "ID": 2481
             }
         ]
     },
