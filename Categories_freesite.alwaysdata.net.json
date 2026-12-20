@@ -188,7 +188,10 @@
             "POLITICAL CLASH",
             "POLICE CRACKDOWN",
             "BORDER SECURITY",
-            "ENERGY CRISIS"
+            "ENERGY CRISIS",
+            "LOCAL ELECTIONS",
+            "VIGILANTISM",
+            "POLITICAL UNREST"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -915,6 +918,14 @@
             {
                 "Name": "ENERGY CRISIS",
                 "ID": 2493
+            },
+            {
+                "Name": "LOCAL ELECTIONS",
+                "ID": 2503
+            },
+            {
+                "Name": "VIGILANTISM",
+                "ID": 2510
             }
         ]
     },

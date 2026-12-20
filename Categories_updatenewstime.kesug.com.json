@@ -254,7 +254,9 @@
             "THEFT",
             "CRIME AND JUSTICE",
             "CURRICULUM",
-            "NEUROSCIENCE"
+            "NEUROSCIENCE",
+            "POLICE ADMINISTRATION",
+            "FAMILY CRIME"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1233,6 +1235,14 @@
             {
                 "Name": "NEUROSCIENCE",
                 "ID": 2525
+            },
+            {
+                "Name": "POLICE ADMINISTRATION",
+                "ID": 2529
+            },
+            {
+                "Name": "FAMILY CRIME",
+                "ID": 2536
             }
         ]
     },
