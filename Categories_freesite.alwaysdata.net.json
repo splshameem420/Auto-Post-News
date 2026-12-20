@@ -187,7 +187,8 @@
             "MILITARY CRIME",
             "POLITICAL CLASH",
             "POLICE CRACKDOWN",
-            "BORDER SECURITY"
+            "BORDER SECURITY",
+            "ENERGY CRISIS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -910,6 +911,10 @@
             {
                 "Name": "BORDER SECURITY",
                 "ID": 2476
+            },
+            {
+                "Name": "ENERGY CRISIS",
+                "ID": 2493
             }
         ]
     },
@@ -1206,7 +1211,8 @@
             "TEXTBOOK DISTRIBUTION",
             "HIGHER EDUCATION",
             "CULTURAL FESTIVAL",
-            "MEDICAL ADMISSION"
+            "MEDICAL ADMISSION",
+            "AGRICULTURE EDUCATION"
         ],
         "ID": 21,
         "Sub Categories": [
@@ -1385,6 +1391,10 @@
             {
                 "Name": "MEDICAL ADMISSION",
                 "ID": 2481
+            },
+            {
+                "Name": "AGRICULTURE EDUCATION",
+                "ID": 2498
             }
         ]
     },

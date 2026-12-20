@@ -253,7 +253,8 @@
             "LOCAL NEWS",
             "THEFT",
             "CRIME AND JUSTICE",
-            "CURRICULUM"
+            "CURRICULUM",
+            "NEUROSCIENCE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1228,6 +1229,10 @@
             {
                 "Name": "CURRICULUM",
                 "ID": 2505
+            },
+            {
+                "Name": "NEUROSCIENCE",
+                "ID": 2525
             }
         ]
     },
