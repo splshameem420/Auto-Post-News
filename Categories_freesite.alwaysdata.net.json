@@ -186,7 +186,8 @@
             "HOUSING",
             "MILITARY CRIME",
             "POLITICAL CLASH",
-            "POLICE CRACKDOWN"
+            "POLICE CRACKDOWN",
+            "BORDER SECURITY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -905,6 +906,10 @@
             {
                 "Name": "POLICE CRACKDOWN",
                 "ID": 2460
+            },
+            {
+                "Name": "BORDER SECURITY",
+                "ID": 2476
             }
         ]
     },
@@ -1760,7 +1765,8 @@
             "SOCIAL MEDIA",
             "BOLLYWOOD NEWS",
             "MOVIES",
-            "FILM"
+            "FILM",
+            "CELEBRITY PROFILE"
         ],
         "Sub Categories": [
             {
@@ -1822,6 +1828,10 @@
             {
                 "Name": "FILM",
                 "ID": 2455
+            },
+            {
+                "Name": "CELEBRITY PROFILE",
+                "ID": 2468
             }
         ]
     },

@@ -251,7 +251,8 @@
             "US IMMIGRATION",
             "KIDNAPPING",
             "LOCAL NEWS",
-            "THEFT"
+            "THEFT",
+            "CRIME AND JUSTICE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1218,6 +1219,10 @@
             {
                 "Name": "THEFT",
                 "ID": 2491
+            },
+            {
+                "Name": "CRIME AND JUSTICE",
+                "ID": 307
             }
         ]
     },
@@ -1761,7 +1766,8 @@
             "AGRO AWARD",
             "CLASSICAL MUSIC",
             "BOOK FESTIVAL",
-            "ART EXHIBITION"
+            "ART EXHIBITION",
+            "DATING APPS"
         ],
         "Sub Categories": [
             {
@@ -1815,6 +1821,10 @@
             {
                 "Name": "ART EXHIBITION",
                 "ID": 2484
+            },
+            {
+                "Name": "DATING APPS",
+                "ID": 2495
             }
         ]
     },
@@ -1857,7 +1867,8 @@
         "Filter": [
             "INFRASTRUCTURE",
             "FINANCIAL SECTOR",
-            "POVERTY AND INEQUALITY"
+            "POVERTY AND INEQUALITY",
+            "BRIDGE DEVELOPMENT"
         ],
         "Sub Categories": [
             {
@@ -1871,6 +1882,10 @@
             {
                 "Name": "POVERTY AND INEQUALITY",
                 "ID": 1244
+            },
+            {
+                "Name": "BRIDGE DEVELOPMENT",
+                "ID": 2500
             }
         ]
     },
