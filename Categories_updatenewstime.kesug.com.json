@@ -256,7 +256,9 @@
             "CURRICULUM",
             "NEUROSCIENCE",
             "POLICE ADMINISTRATION",
-            "FAMILY CRIME"
+            "FAMILY CRIME",
+            "CELEBRITY ARREST",
+            "ISRAELI-PALESTINIAN"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1243,6 +1245,14 @@
             {
                 "Name": "FAMILY CRIME",
                 "ID": 2536
+            },
+            {
+                "Name": "CELEBRITY ARREST",
+                "ID": 2546
+            },
+            {
+                "Name": "ISRAELI-PALESTINIAN",
+                "ID": 2553
             }
         ]
     },
@@ -1922,7 +1932,9 @@
             "CLIMATE CONFERENCE",
             "WATER DISPUTE",
             "WILDLIFE CONSERVATION",
-            "ILLEGAL SOIL CUTTING"
+            "ILLEGAL SOIL CUTTING",
+            "AIR AND NOISE POLLUTION",
+            "WILDLIFE RESCUE"
         ],
         "Sub Categories": [
             {
@@ -1964,6 +1976,14 @@
             {
                 "Name": "ILLEGAL SOIL CUTTING",
                 "ID": 2307
+            },
+            {
+                "Name": "AIR AND NOISE POLLUTION",
+                "ID": 2556
+            },
+            {
+                "Name": "WILDLIFE RESCUE",
+                "ID": 2560
             }
         ]
     },
