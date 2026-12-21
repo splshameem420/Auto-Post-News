@@ -1934,7 +1934,8 @@
             "WILDLIFE CONSERVATION",
             "ILLEGAL SOIL CUTTING",
             "AIR AND NOISE POLLUTION",
-            "WILDLIFE RESCUE"
+            "WILDLIFE RESCUE",
+            "MINING POLLUTION"
         ],
         "Sub Categories": [
             {
@@ -1984,6 +1985,10 @@
             {
                 "Name": "WILDLIFE RESCUE",
                 "ID": 2560
+            },
+            {
+                "Name": "MINING POLLUTION",
+                "ID": 2581
             }
         ]
     },

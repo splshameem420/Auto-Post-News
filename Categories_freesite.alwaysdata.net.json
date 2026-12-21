@@ -192,7 +192,8 @@
             "LOCAL ELECTIONS",
             "VIGILANTISM",
             "POLITICAL UNREST",
-            "MINING DISASTER"
+            "MINING DISASTER",
+            "IRAQ"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -931,6 +932,10 @@
             {
                 "Name": "MINING DISASTER",
                 "ID": 2528
+            },
+            {
+                "Name": "IRAQ",
+                "ID": 2542
             }
         ]
     },
@@ -1439,7 +1444,8 @@
             "PRIVACY",
             "AI",
             "HARDWARE MARKET",
-            "DISPLAY TECHNOLOGY"
+            "DISPLAY TECHNOLOGY",
+            "SEARCH ENGINE"
         ],
         "ID": 148,
         "Sub Categories": [
@@ -1506,6 +1512,10 @@
             {
                 "Name": "DISPLAY TECHNOLOGY",
                 "ID": 2361
+            },
+            {
+                "Name": "SEARCH ENGINE",
+                "ID": 2537
             }
         ]
     },
