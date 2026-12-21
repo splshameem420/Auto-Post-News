@@ -191,7 +191,8 @@
             "ENERGY CRISIS",
             "LOCAL ELECTIONS",
             "VIGILANTISM",
-            "POLITICAL UNREST"
+            "POLITICAL UNREST",
+            "MINING DISASTER"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -926,6 +927,10 @@
             {
                 "Name": "VIGILANTISM",
                 "ID": 2510
+            },
+            {
+                "Name": "MINING DISASTER",
+                "ID": 2528
             }
         ]
     },
@@ -1883,7 +1888,8 @@
             "CLIMATE CHANGE",
             "CLIMATE POLICY",
             "MARINE BIOLOGY",
-            "WILDLIFE RESCUE"
+            "WILDLIFE RESCUE",
+            "WASTE MANAGEMENT"
         ],
         "Sub Categories": [
             {
@@ -1909,6 +1915,10 @@
             {
                 "Name": "WILDLIFE RESCUE",
                 "ID": 2213
+            },
+            {
+                "Name": "WASTE MANAGEMENT",
+                "ID": 2525
             }
         ]
     },
