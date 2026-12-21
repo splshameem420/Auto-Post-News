@@ -194,7 +194,8 @@
             "POLITICAL UNREST",
             "MINING DISASTER",
             "IRAQ",
-            "BANKING AND POLITICS"
+            "BANKING AND POLITICS",
+            "PRESS REFORM"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -941,6 +942,10 @@
             {
                 "Name": "BANKING AND POLITICS",
                 "ID": 2560
+            },
+            {
+                "Name": "PRESS REFORM",
+                "ID": 2567
             }
         ]
     },
@@ -1725,7 +1730,8 @@
             "MUSHROOM FARMING",
             "LITERATURE",
             "FILM",
-            "BOOK FAIR"
+            "BOOK FAIR",
+            "MUSIC"
         ],
         "Sub Categories": [
             {
@@ -1747,6 +1753,10 @@
             {
                 "Name": "BOOK FAIR",
                 "ID": 1685
+            },
+            {
+                "Name": "MUSIC",
+                "ID": 2572
             }
         ]
     },
