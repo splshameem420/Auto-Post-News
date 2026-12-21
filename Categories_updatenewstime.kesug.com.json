@@ -1797,7 +1797,8 @@
             "CLASSICAL MUSIC",
             "BOOK FESTIVAL",
             "ART EXHIBITION",
-            "DATING APPS"
+            "DATING APPS",
+            "PHOTOGRAPHY"
         ],
         "Sub Categories": [
             {
@@ -1855,6 +1856,10 @@
             {
                 "Name": "DATING APPS",
                 "ID": 2495
+            },
+            {
+                "Name": "PHOTOGRAPHY",
+                "ID": 2602
             }
         ]
     },

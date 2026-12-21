@@ -193,7 +193,8 @@
             "VIGILANTISM",
             "POLITICAL UNREST",
             "MINING DISASTER",
-            "IRAQ"
+            "IRAQ",
+            "BANKING AND POLITICS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -936,6 +937,10 @@
             {
                 "Name": "IRAQ",
                 "ID": 2542
+            },
+            {
+                "Name": "BANKING AND POLITICS",
+                "ID": 2560
             }
         ]
     },
@@ -1088,7 +1093,8 @@
             "SOCIAL SATIRE",
             "MEDICAL NEWS",
             "WATER AND SANITATION",
-            "HEALTHCARE REFORM"
+            "HEALTHCARE REFORM",
+            "DISEASE OUTBREAK"
         ],
         "ID": 106,
         "Sub Categories": [
@@ -1167,6 +1173,10 @@
             {
                 "Name": "HEALTHCARE REFORM",
                 "ID": 2320
+            },
+            {
+                "Name": "DISEASE OUTBREAK",
+                "ID": 2551
             }
         ]
     },
