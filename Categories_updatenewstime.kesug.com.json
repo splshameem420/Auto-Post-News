@@ -258,7 +258,8 @@
             "POLICE ADMINISTRATION",
             "FAMILY CRIME",
             "CELEBRITY ARREST",
-            "ISRAELI-PALESTINIAN"
+            "ISRAELI-PALESTINIAN",
+            "HEALTH POLICY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1253,6 +1254,10 @@
             {
                 "Name": "ISRAELI-PALESTINIAN",
                 "ID": 2553
+            },
+            {
+                "Name": "HEALTH POLICY",
+                "ID": 2628
             }
         ]
     },
@@ -1296,7 +1301,8 @@
             "CRYPTOCURRENCY",
             "GOLD MARKET",
             "BANKING",
-            "INTEREST RATES"
+            "INTEREST RATES",
+            "JUDICIAL SERVICE"
         ],
         "ID": 169,
         "Sub Categories": [
@@ -1387,6 +1393,10 @@
             {
                 "Name": "INTEREST RATES",
                 "ID": 2395
+            },
+            {
+                "Name": "JUDICIAL SERVICE",
+                "ID": 2618
             }
         ]
     },

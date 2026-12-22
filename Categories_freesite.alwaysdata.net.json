@@ -1248,7 +1248,8 @@
             "HIGHER EDUCATION",
             "CULTURAL FESTIVAL",
             "MEDICAL ADMISSION",
-            "AGRICULTURE EDUCATION"
+            "AGRICULTURE EDUCATION",
+            "SCHOOL EDUCATION"
         ],
         "ID": 21,
         "Sub Categories": [
@@ -1431,6 +1432,10 @@
             {
                 "Name": "AGRICULTURE EDUCATION",
                 "ID": 2498
+            },
+            {
+                "Name": "SCHOOL EDUCATION",
+                "ID": 2581
             }
         ]
     },
@@ -1460,7 +1465,8 @@
             "AI",
             "HARDWARE MARKET",
             "DISPLAY TECHNOLOGY",
-            "SEARCH ENGINE"
+            "SEARCH ENGINE",
+            "SPACE EXPLORATION"
         ],
         "ID": 148,
         "Sub Categories": [
@@ -1531,6 +1537,10 @@
             {
                 "Name": "SEARCH ENGINE",
                 "ID": 2537
+            },
+            {
+                "Name": "SPACE EXPLORATION",
+                "ID": 2586
             }
         ]
     },
