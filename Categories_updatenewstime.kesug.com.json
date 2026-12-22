@@ -260,7 +260,8 @@
             "CELEBRITY ARREST",
             "ISRAELI-PALESTINIAN",
             "HEALTH POLICY",
-            "TEACHER RECRUITMENT"
+            "TEACHER RECRUITMENT",
+            "PUBLIC HEALTH"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1263,6 +1264,10 @@
             {
                 "Name": "TEACHER RECRUITMENT",
                 "ID": 2634
+            },
+            {
+                "Name": "PUBLIC HEALTH",
+                "ID": 2647
             }
         ]
     },
