@@ -195,7 +195,8 @@
             "MINING DISASTER",
             "IRAQ",
             "BANKING AND POLITICS",
-            "PRESS REFORM"
+            "PRESS REFORM",
+            "LIVELIHOOD"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -946,6 +947,10 @@
             {
                 "Name": "PRESS REFORM",
                 "ID": 2567
+            },
+            {
+                "Name": "LIVELIHOOD",
+                "ID": 2617
             }
         ]
     },

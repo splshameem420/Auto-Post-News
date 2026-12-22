@@ -261,7 +261,8 @@
             "ISRAELI-PALESTINIAN",
             "HEALTH POLICY",
             "TEACHER RECRUITMENT",
-            "PUBLIC HEALTH"
+            "PUBLIC HEALTH",
+            "TRAFFIC ACCIDENT"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1268,6 +1269,10 @@
             {
                 "Name": "PUBLIC HEALTH",
                 "ID": 2647
+            },
+            {
+                "Name": "TRAFFIC ACCIDENT",
+                "ID": 2660
             }
         ]
     },
@@ -1891,7 +1896,8 @@
             "ROAD SAFETY",
             "READING HABITS",
             "RELIGION",
-            "AWARDS"
+            "AWARDS",
+            "MISSING CHILDREN"
         ],
         "Sub Categories": [
             {
@@ -1913,6 +1919,10 @@
             {
                 "Name": "AWARDS",
                 "ID": 2419
+            },
+            {
+                "Name": "MISSING CHILDREN",
+                "ID": 2670
             }
         ]
     },
