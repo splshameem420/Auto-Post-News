@@ -259,7 +259,8 @@
             "FAMILY CRIME",
             "CELEBRITY ARREST",
             "ISRAELI-PALESTINIAN",
-            "HEALTH POLICY"
+            "HEALTH POLICY",
+            "TEACHER RECRUITMENT"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1258,6 +1259,10 @@
             {
                 "Name": "HEALTH POLICY",
                 "ID": 2628
+            },
+            {
+                "Name": "TEACHER RECRUITMENT",
+                "ID": 2634
             }
         ]
     },
