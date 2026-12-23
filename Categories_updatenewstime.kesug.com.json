@@ -1939,7 +1939,8 @@
             "FINANCIAL SECTOR",
             "POVERTY AND INEQUALITY",
             "BRIDGE DEVELOPMENT",
-            "DIGITAL PAYMENT"
+            "DIGITAL PAYMENT",
+            "FOREIGN AID"
         ],
         "Sub Categories": [
             {
@@ -1961,6 +1962,10 @@
             {
                 "Name": "DIGITAL PAYMENT",
                 "ID": 2681
+            },
+            {
+                "Name": "FOREIGN AID",
+                "ID": 2689
             }
         ]
     },
