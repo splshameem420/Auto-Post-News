@@ -262,7 +262,8 @@
             "HEALTH POLICY",
             "TEACHER RECRUITMENT",
             "PUBLIC HEALTH",
-            "TRAFFIC ACCIDENT"
+            "TRAFFIC ACCIDENT",
+            "HUMAN INTEREST"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1273,6 +1274,10 @@
             {
                 "Name": "TRAFFIC ACCIDENT",
                 "ID": 2660
+            },
+            {
+                "Name": "HUMAN INTEREST",
+                "ID": 2675
             }
         ]
     },
@@ -1933,7 +1938,8 @@
             "INFRASTRUCTURE",
             "FINANCIAL SECTOR",
             "POVERTY AND INEQUALITY",
-            "BRIDGE DEVELOPMENT"
+            "BRIDGE DEVELOPMENT",
+            "DIGITAL PAYMENT"
         ],
         "Sub Categories": [
             {
@@ -1951,6 +1957,10 @@
             {
                 "Name": "BRIDGE DEVELOPMENT",
                 "ID": 2500
+            },
+            {
+                "Name": "DIGITAL PAYMENT",
+                "ID": 2681
             }
         ]
     },

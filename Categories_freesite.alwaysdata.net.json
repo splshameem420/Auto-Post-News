@@ -196,7 +196,8 @@
             "IRAQ",
             "BANKING AND POLITICS",
             "PRESS REFORM",
-            "LIVELIHOOD"
+            "LIVELIHOOD",
+            "INDIAN POLITICS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -951,6 +952,10 @@
             {
                 "Name": "LIVELIHOOD",
                 "ID": 2617
+            },
+            {
+                "Name": "INDIAN POLITICS",
+                "ID": 2630
             }
         ]
     },
@@ -990,7 +995,8 @@
             "CORPORATE GOVERNANCE",
             "NATIONAL SAVINGS",
             "BILLIONAIRES",
-            "ENTREPRENEURSHIP"
+            "ENTREPRENEURSHIP",
+            "ENERGY & COMMODITIES"
         ],
         "ID": 205,
         "Sub Categories": [
@@ -1065,6 +1071,10 @@
             {
                 "Name": "ENTREPRENEURSHIP",
                 "ID": 2306
+            },
+            {
+                "Name": "ENERGY & COMMODITIES",
+                "ID": 2637
             }
         ]
     },
