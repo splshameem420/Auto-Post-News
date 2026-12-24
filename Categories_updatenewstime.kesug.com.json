@@ -268,7 +268,8 @@
             "BOMB BLAST",
             "CURRENT AFFAIRS",
             "ARMS TRADE",
-            "SCHOOL ADMINISTRATION"
+            "SCHOOL ADMINISTRATION",
+            "UKRAINE WAR"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1303,6 +1304,10 @@
             {
                 "Name": "SCHOOL ADMINISTRATION",
                 "ID": 2742
+            },
+            {
+                "Name": "UKRAINE WAR",
+                "ID": 2756
             }
         ]
     },

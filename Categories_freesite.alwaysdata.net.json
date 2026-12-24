@@ -201,7 +201,8 @@
             "COALITION POLITICS",
             "ARSON",
             "DEFENSE TECH",
-            "ROAD TRANSPORT"
+            "ROAD TRANSPORT",
+            "CITY CORPORATION"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -976,6 +977,10 @@
             {
                 "Name": "ROAD TRANSPORT",
                 "ID": 2698
+            },
+            {
+                "Name": "CITY CORPORATION",
+                "ID": 2701
             }
         ]
     },
