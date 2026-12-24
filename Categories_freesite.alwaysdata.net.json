@@ -199,7 +199,9 @@
             "LIVELIHOOD",
             "INDIAN POLITICS",
             "COALITION POLITICS",
-            "ARSON"
+            "ARSON",
+            "DEFENSE TECH",
+            "ROAD TRANSPORT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -966,6 +968,14 @@
             {
                 "Name": "ARSON",
                 "ID": 2685
+            },
+            {
+                "Name": "DEFENSE TECH",
+                "ID": 2697
+            },
+            {
+                "Name": "ROAD TRANSPORT",
+                "ID": 2698
             }
         ]
     },

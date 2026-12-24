@@ -266,7 +266,9 @@
             "HUMAN INTEREST",
             "POLITICAL PROTEST",
             "BOMB BLAST",
-            "CURRENT AFFAIRS"
+            "CURRENT AFFAIRS",
+            "ARMS TRADE",
+            "SCHOOL ADMINISTRATION"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1293,6 +1295,14 @@
             {
                 "Name": "CURRENT AFFAIRS",
                 "ID": 2730
+            },
+            {
+                "Name": "ARMS TRADE",
+                "ID": 2738
+            },
+            {
+                "Name": "SCHOOL ADMINISTRATION",
+                "ID": 2742
             }
         ]
     },
@@ -1577,7 +1587,8 @@
             "ARTIFICIAL INTELLIGENCE",
             "EXPORT CONTROL",
             "GAMING",
-            "AI REGULATION"
+            "AI REGULATION",
+            "AMATEUR RADIO"
         ],
         "ID": 9,
         "Sub Categories": [
@@ -1620,6 +1631,10 @@
             {
                 "Name": "AI REGULATION",
                 "ID": 2300
+            },
+            {
+                "Name": "AMATEUR RADIO",
+                "ID": 2732
             }
         ]
     },
@@ -1764,7 +1779,8 @@
             "SHOWBIZ",
             "CELEBRITY NEWS",
             "FILM AWARDS",
-            "FILM FESTIVAL"
+            "FILM FESTIVAL",
+            "FILM MUSIC"
         ],
         "Sub Categories": [
             {
@@ -1822,6 +1838,10 @@
             {
                 "Name": "FILM FESTIVAL",
                 "ID": 2450
+            },
+            {
+                "Name": "FILM MUSIC",
+                "ID": 2747
             }
         ]
     },
