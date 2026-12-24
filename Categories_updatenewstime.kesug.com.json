@@ -2063,7 +2063,8 @@
             "APOCALYPTIC PREDICTIONS",
             "SPACEFLIGHT",
             "PHYSICS",
-            "ASTRONOMY"
+            "ASTRONOMY",
+            "HISTORY OF SCIENCE"
         ],
         "Sub Categories": [
             {
@@ -2081,6 +2082,10 @@
             {
                 "Name": "ASTRONOMY",
                 "ID": 1569
+            },
+            {
+                "Name": "HISTORY OF SCIENCE",
+                "ID": 2712
             }
         ]
     },

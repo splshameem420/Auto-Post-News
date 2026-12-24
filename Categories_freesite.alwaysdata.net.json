@@ -197,7 +197,8 @@
             "BANKING AND POLITICS",
             "PRESS REFORM",
             "LIVELIHOOD",
-            "INDIAN POLITICS"
+            "INDIAN POLITICS",
+            "COALITION POLITICS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -956,6 +957,10 @@
             {
                 "Name": "INDIAN POLITICS",
                 "ID": 2630
+            },
+            {
+                "Name": "COALITION POLITICS",
+                "ID": 2668
             }
         ]
     },
