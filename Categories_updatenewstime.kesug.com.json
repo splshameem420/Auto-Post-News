@@ -263,7 +263,10 @@
             "TEACHER RECRUITMENT",
             "PUBLIC HEALTH",
             "TRAFFIC ACCIDENT",
-            "HUMAN INTEREST"
+            "HUMAN INTEREST",
+            "POLITICAL PROTEST",
+            "BOMB BLAST",
+            "CURRENT AFFAIRS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1278,6 +1281,18 @@
             {
                 "Name": "HUMAN INTEREST",
                 "ID": 2675
+            },
+            {
+                "Name": "POLITICAL PROTEST",
+                "ID": 2720
+            },
+            {
+                "Name": "BOMB BLAST",
+                "ID": 2725
+            },
+            {
+                "Name": "CURRENT AFFAIRS",
+                "ID": 2730
             }
         ]
     },

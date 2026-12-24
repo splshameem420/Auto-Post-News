@@ -198,7 +198,8 @@
             "PRESS REFORM",
             "LIVELIHOOD",
             "INDIAN POLITICS",
-            "COALITION POLITICS"
+            "COALITION POLITICS",
+            "ARSON"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -961,6 +962,10 @@
             {
                 "Name": "COALITION POLITICS",
                 "ID": 2668
+            },
+            {
+                "Name": "ARSON",
+                "ID": 2685
             }
         ]
     },
@@ -1461,6 +1466,10 @@
             {
                 "Name": "SCHOOL EDUCATION",
                 "ID": 2581
+            },
+            {
+                "Name": "TEXTBOOK DISTRIBUTION",
+                "ID": 2679
             }
         ]
     },
@@ -1994,7 +2003,8 @@
             "SPACE RESEARCH",
             "SPACE EXPLORATION",
             "SPACE",
-            "SPACE MISSION"
+            "SPACE MISSION",
+            "ASTRONOMY"
         ],
         "Sub Categories": [
             {
@@ -2008,6 +2018,10 @@
             {
                 "Name": "SPACE",
                 "ID": 1607
+            },
+            {
+                "Name": "ASTRONOMY",
+                "ID": 2688
             }
         ]
     },
