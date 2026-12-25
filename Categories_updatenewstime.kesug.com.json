@@ -269,7 +269,8 @@
             "CURRENT AFFAIRS",
             "ARMS TRADE",
             "SCHOOL ADMINISTRATION",
-            "UKRAINE WAR"
+            "UKRAINE WAR",
+            "LIBYA"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1308,6 +1309,10 @@
             {
                 "Name": "UKRAINE WAR",
                 "ID": 2756
+            },
+            {
+                "Name": "LIBYA",
+                "ID": 2766
             }
         ]
     },
@@ -2104,7 +2109,8 @@
             "SPACEFLIGHT",
             "PHYSICS",
             "ASTRONOMY",
-            "HISTORY OF SCIENCE"
+            "HISTORY OF SCIENCE",
+            "SPACE EXPLORATION"
         ],
         "Sub Categories": [
             {
@@ -2126,6 +2132,10 @@
             {
                 "Name": "HISTORY OF SCIENCE",
                 "ID": 2712
+            },
+            {
+                "Name": "SPACE EXPLORATION",
+                "ID": 2762
             }
         ]
     },
