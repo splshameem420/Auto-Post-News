@@ -271,7 +271,10 @@
             "SCHOOL ADMINISTRATION",
             "UKRAINE WAR",
             "LIBYA",
-            "POLICE ENCOUNTER"
+            "POLICE ENCOUNTER",
+            "TRADE TECHNOLOGY",
+            "INFRASTRUCTURE",
+            "POLICE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1318,6 +1321,18 @@
             {
                 "Name": "POLICE ENCOUNTER",
                 "ID": 2771
+            },
+            {
+                "Name": "TRADE TECHNOLOGY",
+                "ID": 2781
+            },
+            {
+                "Name": "INFRASTRUCTURE",
+                "ID": 2783
+            },
+            {
+                "Name": "POLICE",
+                "ID": 2791
             }
         ]
     },

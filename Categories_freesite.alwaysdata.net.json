@@ -203,7 +203,8 @@
             "DEFENSE TECH",
             "ROAD TRANSPORT",
             "CITY CORPORATION",
-            "CHRISTMAS FESTIVAL"
+            "CHRISTMAS FESTIVAL",
+            "FAR-RIGHT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -986,6 +987,10 @@
             {
                 "Name": "CHRISTMAS FESTIVAL",
                 "ID": 2713
+            },
+            {
+                "Name": "FAR-RIGHT",
+                "ID": 2723
             }
         ]
     },
@@ -1299,7 +1304,8 @@
             "CULTURAL FESTIVAL",
             "MEDICAL ADMISSION",
             "AGRICULTURE EDUCATION",
-            "SCHOOL EDUCATION"
+            "SCHOOL EDUCATION",
+            "CURRICULUM"
         ],
         "ID": 21,
         "Sub Categories": [
@@ -1490,6 +1496,10 @@
             {
                 "Name": "TEXTBOOK DISTRIBUTION",
                 "ID": 2679
+            },
+            {
+                "Name": "CURRICULUM",
+                "ID": 2728
             }
         ]
     },
@@ -1896,7 +1906,8 @@
             "BOLLYWOOD NEWS",
             "MOVIES",
             "FILM",
-            "CELEBRITY PROFILE"
+            "CELEBRITY PROFILE",
+            "FILM PHOTOGRAPHY"
         ],
         "Sub Categories": [
             {
@@ -1962,6 +1973,10 @@
             {
                 "Name": "CELEBRITY PROFILE",
                 "ID": 2468
+            },
+            {
+                "Name": "FILM PHOTOGRAPHY",
+                "ID": 2733
             }
         ]
     },
