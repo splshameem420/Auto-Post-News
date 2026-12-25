@@ -274,7 +274,9 @@
             "POLICE ENCOUNTER",
             "TRADE TECHNOLOGY",
             "INFRASTRUCTURE",
-            "POLICE"
+            "POLICE",
+            "COAL MINE BLAST",
+            "PUBLIC SAFETY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1333,6 +1335,14 @@
             {
                 "Name": "POLICE",
                 "ID": 2791
+            },
+            {
+                "Name": "COAL MINE BLAST",
+                "ID": 2795
+            },
+            {
+                "Name": "PUBLIC SAFETY",
+                "ID": 2802
             }
         ]
     },

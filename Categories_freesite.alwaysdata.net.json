@@ -204,7 +204,10 @@
             "ROAD TRANSPORT",
             "CITY CORPORATION",
             "CHRISTMAS FESTIVAL",
-            "FAR-RIGHT"
+            "FAR-RIGHT",
+            "MEDIA NEWS",
+            "INTRA-PARTY CONFLICT",
+            "PORT SECURITY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -991,6 +994,18 @@
             {
                 "Name": "FAR-RIGHT",
                 "ID": 2723
+            },
+            {
+                "Name": "MEDIA NEWS",
+                "ID": 2738
+            },
+            {
+                "Name": "INTRA-PARTY CONFLICT",
+                "ID": 2739
+            },
+            {
+                "Name": "PORT SECURITY",
+                "ID": 2742
             }
         ]
     },
