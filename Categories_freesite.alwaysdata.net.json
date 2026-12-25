@@ -202,7 +202,8 @@
             "ARSON",
             "DEFENSE TECH",
             "ROAD TRANSPORT",
-            "CITY CORPORATION"
+            "CITY CORPORATION",
+            "CHRISTMAS FESTIVAL"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -981,6 +982,10 @@
             {
                 "Name": "CITY CORPORATION",
                 "ID": 2701
+            },
+            {
+                "Name": "CHRISTMAS FESTIVAL",
+                "ID": 2713
             }
         ]
     },
@@ -1515,7 +1520,8 @@
             "HARDWARE MARKET",
             "DISPLAY TECHNOLOGY",
             "SEARCH ENGINE",
-            "SPACE EXPLORATION"
+            "SPACE EXPLORATION",
+            "DEFENSE TECH"
         ],
         "ID": 148,
         "Sub Categories": [
@@ -1590,6 +1596,10 @@
             {
                 "Name": "SPACE EXPLORATION",
                 "ID": 2586
+            },
+            {
+                "Name": "DEFENSE TECH",
+                "ID": 2718
             }
         ]
     },

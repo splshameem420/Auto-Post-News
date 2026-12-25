@@ -270,7 +270,8 @@
             "ARMS TRADE",
             "SCHOOL ADMINISTRATION",
             "UKRAINE WAR",
-            "LIBYA"
+            "LIBYA",
+            "POLICE ENCOUNTER"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1313,6 +1314,10 @@
             {
                 "Name": "LIBYA",
                 "ID": 2766
+            },
+            {
+                "Name": "POLICE ENCOUNTER",
+                "ID": 2771
             }
         ]
     },
