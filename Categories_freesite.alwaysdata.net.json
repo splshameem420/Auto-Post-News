@@ -208,7 +208,8 @@
             "MEDIA NEWS",
             "INTRA-PARTY CONFLICT",
             "PORT SECURITY",
-            "IRAN"
+            "IRAN",
+            "RELIGIOUS WELFARE"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1011,6 +1012,10 @@
             {
                 "Name": "IRAN",
                 "ID": 2758
+            },
+            {
+                "Name": "RELIGIOUS WELFARE",
+                "ID": 2774
             }
         ]
     },
@@ -1174,7 +1179,9 @@
             "MEDICAL NEWS",
             "WATER AND SANITATION",
             "HEALTHCARE REFORM",
-            "DISEASE OUTBREAK"
+            "DISEASE OUTBREAK",
+            "YOUTH EVENT",
+            "MEN'S HEALTH"
         ],
         "ID": 106,
         "Sub Categories": [
@@ -1257,6 +1264,14 @@
             {
                 "Name": "DISEASE OUTBREAK",
                 "ID": 2551
+            },
+            {
+                "Name": "YOUTH EVENT",
+                "ID": 2762
+            },
+            {
+                "Name": "MEN'S HEALTH",
+                "ID": 2779
             }
         ]
     },

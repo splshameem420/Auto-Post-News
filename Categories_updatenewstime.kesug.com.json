@@ -276,7 +276,8 @@
             "INFRASTRUCTURE",
             "POLICE",
             "COAL MINE BLAST",
-            "PUBLIC SAFETY"
+            "PUBLIC SAFETY",
+            "PRESIDENTIAL ELECTION"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1343,6 +1344,10 @@
             {
                 "Name": "PUBLIC SAFETY",
                 "ID": 2802
+            },
+            {
+                "Name": "PRESIDENTIAL ELECTION",
+                "ID": 2817
             }
         ]
     },
@@ -1628,7 +1633,8 @@
             "EXPORT CONTROL",
             "GAMING",
             "AI REGULATION",
-            "AMATEUR RADIO"
+            "AMATEUR RADIO",
+            "INTERNET HISTORY"
         ],
         "ID": 9,
         "Sub Categories": [
@@ -1675,6 +1681,10 @@
             {
                 "Name": "AMATEUR RADIO",
                 "ID": 2732
+            },
+            {
+                "Name": "INTERNET HISTORY",
+                "ID": 2813
             }
         ]
     },
