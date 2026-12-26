@@ -207,7 +207,8 @@
             "FAR-RIGHT",
             "MEDIA NEWS",
             "INTRA-PARTY CONFLICT",
-            "PORT SECURITY"
+            "PORT SECURITY",
+            "IRAN"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1006,6 +1007,10 @@
             {
                 "Name": "PORT SECURITY",
                 "ID": 2742
+            },
+            {
+                "Name": "IRAN",
+                "ID": 2758
             }
         ]
     },
@@ -1648,7 +1653,8 @@
             "FOOTBALL GOVERNANCE",
             "FORMULA 1",
             "ATHLETICS",
-            "WINTER SPORTS"
+            "WINTER SPORTS",
+            "SPORTS AWARDS"
         ],
         "ID": 59,
         "Sub Categories": [
@@ -1691,6 +1697,14 @@
             {
                 "Name": "WINTER SPORTS",
                 "ID": 2039
+            },
+            {
+                "Name": "SPORTS AWARDS",
+                "ID": 2747
+            },
+            {
+                "Name": "BASKETBALL",
+                "ID": 2752
             }
         ]
     },
