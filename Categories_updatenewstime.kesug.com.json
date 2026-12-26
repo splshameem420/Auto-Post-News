@@ -277,7 +277,8 @@
             "POLICE",
             "COAL MINE BLAST",
             "PUBLIC SAFETY",
-            "PRESIDENTIAL ELECTION"
+            "PRESIDENTIAL ELECTION",
+            "POLITICAL CLASH"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1348,6 +1349,10 @@
             {
                 "Name": "PRESIDENTIAL ELECTION",
                 "ID": 2817
+            },
+            {
+                "Name": "POLITICAL CLASH",
+                "ID": 2834
             }
         ]
     },
@@ -1708,7 +1713,8 @@
             "CHESS",
             "WOMEN'S SOCCER",
             "MOTOR RACING",
-            "BOXING"
+            "BOXING",
+            "FOOTBALL TRANSFERS"
         ],
         "ID": 10,
         "Sub Categories": [
@@ -1751,6 +1757,10 @@
             {
                 "Name": "BOXING",
                 "ID": 2150
+            },
+            {
+                "Name": "FOOTBALL TRANSFERS",
+                "ID": 2837
             }
         ]
     },

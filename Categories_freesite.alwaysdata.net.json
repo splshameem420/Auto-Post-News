@@ -209,7 +209,9 @@
             "INTRA-PARTY CONFLICT",
             "PORT SECURITY",
             "IRAN",
-            "RELIGIOUS WELFARE"
+            "RELIGIOUS WELFARE",
+            "DOMESTIC VIOLENCE",
+            "FRAUD"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1016,6 +1018,14 @@
             {
                 "Name": "RELIGIOUS WELFARE",
                 "ID": 2774
+            },
+            {
+                "Name": "DOMESTIC VIOLENCE",
+                "ID": 2798
+            },
+            {
+                "Name": "FRAUD",
+                "ID": 2804
             }
         ]
     },
