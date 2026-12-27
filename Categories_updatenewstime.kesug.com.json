@@ -279,7 +279,9 @@
             "PUBLIC SAFETY",
             "PRESIDENTIAL ELECTION",
             "POLITICAL CLASH",
-            "OPPOSITION"
+            "OPPOSITION",
+            "RAILWAY",
+            "TRAGEDY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1358,6 +1360,14 @@
             {
                 "Name": "OPPOSITION",
                 "ID": 2852
+            },
+            {
+                "Name": "RAILWAY",
+                "ID": 2856
+            },
+            {
+                "Name": "TRAGEDY",
+                "ID": 2859
             }
         ]
     },

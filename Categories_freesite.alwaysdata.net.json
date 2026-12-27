@@ -213,7 +213,8 @@
             "DOMESTIC VIOLENCE",
             "FRAUD",
             "IRAQ SECURITY",
-            "POLICE RECRUITMENT"
+            "POLICE RECRUITMENT",
+            "SUDAN CONFLICT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1036,6 +1037,10 @@
             {
                 "Name": "POLICE RECRUITMENT",
                 "ID": 2816
+            },
+            {
+                "Name": "SUDAN CONFLICT",
+                "ID": 2825
             }
         ]
     },
@@ -1586,7 +1591,8 @@
             "DISPLAY TECHNOLOGY",
             "SEARCH ENGINE",
             "SPACE EXPLORATION",
-            "DEFENSE TECH"
+            "DEFENSE TECH",
+            "FUTURE TRENDS"
         ],
         "ID": 148,
         "Sub Categories": [
@@ -1665,6 +1671,10 @@
             {
                 "Name": "DEFENSE TECH",
                 "ID": 2718
+            },
+            {
+                "Name": "FUTURE TRENDS",
+                "ID": 2821
             }
         ]
     },
