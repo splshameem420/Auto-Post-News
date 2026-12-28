@@ -282,7 +282,9 @@
             "OPPOSITION",
             "RAILWAY",
             "TRAGEDY",
-            "CAMPUS POLITICS"
+            "CAMPUS POLITICS",
+            "REGIONAL POLITICS",
+            "MONETARY POLICY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1373,6 +1375,14 @@
             {
                 "Name": "CAMPUS POLITICS",
                 "ID": 2864
+            },
+            {
+                "Name": "REGIONAL POLITICS",
+                "ID": 2877
+            },
+            {
+                "Name": "MONETARY POLICY",
+                "ID": 2878
             }
         ]
     },

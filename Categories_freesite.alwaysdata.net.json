@@ -217,7 +217,9 @@
             "SUDAN CONFLICT",
             "POLITICAL CRIME",
             "NATIONAL POLITICS",
-            "ZAKAT"
+            "ZAKAT",
+            "CYBERCRIME",
+            "CAPITAL PUNISHMENT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1056,6 +1058,14 @@
             {
                 "Name": "ZAKAT",
                 "ID": 2842
+            },
+            {
+                "Name": "CYBERCRIME",
+                "ID": 2852
+            },
+            {
+                "Name": "CAPITAL PUNISHMENT",
+                "ID": 2857
             }
         ]
     },
