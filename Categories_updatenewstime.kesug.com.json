@@ -284,7 +284,8 @@
             "TRAGEDY",
             "CAMPUS POLITICS",
             "REGIONAL POLITICS",
-            "MONETARY POLICY"
+            "MONETARY POLICY",
+            "US CUBA CONFLICT"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1383,6 +1384,10 @@
             {
                 "Name": "MONETARY POLICY",
                 "ID": 2878
+            },
+            {
+                "Name": "US CUBA CONFLICT",
+                "ID": 2885
             }
         ]
     },
