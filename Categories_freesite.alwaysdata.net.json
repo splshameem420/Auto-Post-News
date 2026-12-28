@@ -216,7 +216,8 @@
             "POLICE RECRUITMENT",
             "SUDAN CONFLICT",
             "POLITICAL CRIME",
-            "NATIONAL POLITICS"
+            "NATIONAL POLITICS",
+            "ZAKAT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1051,6 +1052,10 @@
             {
                 "Name": "NATIONAL POLITICS",
                 "ID": 2839
+            },
+            {
+                "Name": "ZAKAT",
+                "ID": 2842
             }
         ]
     },
