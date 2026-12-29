@@ -285,7 +285,8 @@
             "CAMPUS POLITICS",
             "REGIONAL POLITICS",
             "MONETARY POLICY",
-            "US CUBA CONFLICT"
+            "US CUBA CONFLICT",
+            "ENVIRONMENTAL CRISIS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1388,6 +1389,10 @@
             {
                 "Name": "US CUBA CONFLICT",
                 "ID": 2885
+            },
+            {
+                "Name": "ENVIRONMENTAL CRISIS",
+                "ID": 2899
             }
         ]
     },
