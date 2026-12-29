@@ -219,7 +219,8 @@
             "NATIONAL POLITICS",
             "ZAKAT",
             "CYBERCRIME",
-            "CAPITAL PUNISHMENT"
+            "CAPITAL PUNISHMENT",
+            "MILITARY CONFLICT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1066,6 +1067,10 @@
             {
                 "Name": "CAPITAL PUNISHMENT",
                 "ID": 2857
+            },
+            {
+                "Name": "MILITARY CONFLICT",
+                "ID": 2871
             }
         ]
     },
