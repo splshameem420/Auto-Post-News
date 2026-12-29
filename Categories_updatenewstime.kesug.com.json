@@ -1432,7 +1432,8 @@
             "GOLD MARKET",
             "BANKING",
             "INTEREST RATES",
-            "JUDICIAL SERVICE"
+            "JUDICIAL SERVICE",
+            "CURRENCY EXCHANGE"
         ],
         "ID": 169,
         "Sub Categories": [
@@ -1527,6 +1528,10 @@
             {
                 "Name": "JUDICIAL SERVICE",
                 "ID": 2618
+            },
+            {
+                "Name": "CURRENCY EXCHANGE",
+                "ID": 2889
             }
         ]
     },

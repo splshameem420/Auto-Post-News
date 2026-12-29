@@ -9726,5 +9726,29 @@
     {
         "Tag Name": "espionage",
         "ID": 1191
+    },
+    {
+        "Tag Name": "ড্রোন কর্মসূচি",
+        "ID": 2879
+    },
+    {
+        "Tag Name": "মার্কিন হামলা",
+        "ID": 2880
+    },
+    {
+        "Tag Name": "Cuba drone strike",
+        "ID": 2881
+    },
+    {
+        "Tag Name": "Cuba Protest",
+        "ID": 2882
+    },
+    {
+        "Tag Name": "সীমান্ত পরিস্থিতি",
+        "ID": 2883
+    },
+    {
+        "Tag Name": "মাশরাফি বিন মোর্ত্তজা",
+        "ID": 2884
     }
 ]
