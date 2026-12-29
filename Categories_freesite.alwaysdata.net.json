@@ -222,7 +222,9 @@
             "CAPITAL PUNISHMENT",
             "MILITARY CONFLICT",
             "GAZA CONFLICT",
-            "MILITARY HELICOPTERS"
+            "MILITARY HELICOPTERS",
+            "LEBANON",
+            "REAL ESTATE"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1081,6 +1083,14 @@
             {
                 "Name": "MILITARY HELICOPTERS",
                 "ID": 2892
+            },
+            {
+                "Name": "LEBANON",
+                "ID": 2902
+            },
+            {
+                "Name": "REAL ESTATE",
+                "ID": 2904
             }
         ]
     },

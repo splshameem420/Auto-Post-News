@@ -9790,5 +9790,45 @@
     {
         "Tag Name": "Bangladesh Air Force",
         "ID": 2896
+    },
+    {
+        "Tag Name": "কারাগার",
+        "ID": 2897
+    },
+    {
+        "Tag Name": "কুষ্টিয়া জেলা কারাগার",
+        "ID": 2898
+    },
+    {
+        "Tag Name": "নিরাপত্তা ব্যবস্থা",
+        "ID": 2899
+    },
+    {
+        "Tag Name": "কারা অধিদপ্তর",
+        "ID": 2900
+    },
+    {
+        "Tag Name": "বিশেষ সতর্কতা",
+        "ID": 2901
+    },
+    {
+        "Tag Name": "disarmament",
+        "ID": 2903
+    },
+    {
+        "Tag Name": "Bitcoin",
+        "ID": 2905
+    },
+    {
+        "Tag Name": "Nevis",
+        "ID": 2906
+    },
+    {
+        "Tag Name": "Private City",
+        "ID": 2907
+    },
+    {
+        "Tag Name": "Colonialism",
+        "ID": 2908
     }
 ]
