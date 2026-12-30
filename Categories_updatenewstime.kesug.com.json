@@ -1448,7 +1448,8 @@
             "BANKING",
             "INTEREST RATES",
             "JUDICIAL SERVICE",
-            "CURRENCY EXCHANGE"
+            "CURRENCY EXCHANGE",
+            "PUBLIC ADMINISTRATION"
         ],
         "ID": 169,
         "Sub Categories": [
@@ -1547,6 +1548,10 @@
             {
                 "Name": "CURRENCY EXCHANGE",
                 "ID": 2889
+            },
+            {
+                "Name": "PUBLIC ADMINISTRATION",
+                "ID": 2943
             }
         ]
     },
@@ -2100,7 +2105,8 @@
             "POVERTY AND INEQUALITY",
             "BRIDGE DEVELOPMENT",
             "DIGITAL PAYMENT",
-            "FOREIGN AID"
+            "FOREIGN AID",
+            "AGRI-MARKET"
         ],
         "Sub Categories": [
             {
@@ -2126,6 +2132,10 @@
             {
                 "Name": "FOREIGN AID",
                 "ID": 2689
+            },
+            {
+                "Name": "AGRI-MARKET",
+                "ID": 2938
             }
         ]
     },
