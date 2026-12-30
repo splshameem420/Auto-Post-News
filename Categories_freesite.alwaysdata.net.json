@@ -225,7 +225,9 @@
             "MILITARY HELICOPTERS",
             "LEBANON",
             "REAL ESTATE",
-            "INTERNATIONAL PROTESTS"
+            "INTERNATIONAL PROTESTS",
+            "US CUBA CONFLICT",
+            "PRISON UNREST"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1096,6 +1098,14 @@
             {
                 "Name": "INTERNATIONAL PROTESTS",
                 "ID": 2914
+            },
+            {
+                "Name": "US CUBA CONFLICT",
+                "ID": 2925
+            },
+            {
+                "Name": "PRISON UNREST",
+                "ID": 2928
             }
         ]
     },

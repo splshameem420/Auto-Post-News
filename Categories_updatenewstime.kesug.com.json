@@ -287,7 +287,8 @@
             "MONETARY POLICY",
             "US CUBA CONFLICT",
             "ENVIRONMENTAL CRISIS",
-            "US FOREIGN POLICY"
+            "US FOREIGN POLICY",
+            "GLOBAL CRISIS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1398,6 +1399,10 @@
             {
                 "Name": "US FOREIGN POLICY",
                 "ID": 2920
+            },
+            {
+                "Name": "GLOBAL CRISIS",
+                "ID": 2931
             }
         ]
     },
