@@ -286,7 +286,8 @@
             "REGIONAL POLITICS",
             "MONETARY POLICY",
             "US CUBA CONFLICT",
-            "ENVIRONMENTAL CRISIS"
+            "ENVIRONMENTAL CRISIS",
+            "US FOREIGN POLICY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1393,6 +1394,10 @@
             {
                 "Name": "ENVIRONMENTAL CRISIS",
                 "ID": 2899
+            },
+            {
+                "Name": "US FOREIGN POLICY",
+                "ID": 2920
             }
         ]
     },
@@ -2243,12 +2248,17 @@
         "Category Name": "JOBS",
         "ID": 1635,
         "Filter": [
-            "JOB CIRCULAR"
+            "JOB CIRCULAR",
+            "GOVERNMENT JOBS"
         ],
         "Sub Categories": [
             {
                 "Name": "JOB CIRCULAR",
                 "ID": 1636
+            },
+            {
+                "Name": "GOVERNMENT JOBS",
+                "ID": 2912
             }
         ]
     },
