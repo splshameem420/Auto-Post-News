@@ -224,7 +224,8 @@
             "GAZA CONFLICT",
             "MILITARY HELICOPTERS",
             "LEBANON",
-            "REAL ESTATE"
+            "REAL ESTATE",
+            "INTERNATIONAL PROTESTS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1091,6 +1092,10 @@
             {
                 "Name": "REAL ESTATE",
                 "ID": 2904
+            },
+            {
+                "Name": "INTERNATIONAL PROTESTS",
+                "ID": 2914
             }
         ]
     },

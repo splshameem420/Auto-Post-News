@@ -9850,5 +9850,41 @@
     {
         "Tag Name": "Defense",
         "ID": 2913
+    },
+    {
+        "Tag Name": "Amsterdam",
+        "ID": 2915
+    },
+    {
+        "Tag Name": "US Military",
+        "ID": 2471
+    },
+    {
+        "Tag Name": "নেদারল্যান্ডস",
+        "ID": 2916
+    },
+    {
+        "Tag Name": "মঙ্গোলিয়া",
+        "ID": 2917
+    },
+    {
+        "Tag Name": "বৌদ্ধ ধর্ম",
+        "ID": 2918
+    },
+    {
+        "Tag Name": "চিন",
+        "ID": 2919
+    },
+    {
+        "Tag Name": "Mongolia",
+        "ID": 2920
+    },
+    {
+        "Tag Name": "কিউবা হামলা",
+        "ID": 2921
+    },
+    {
+        "Tag Name": "রাশিয়া চীন",
+        "ID": 2922
     }
 ]

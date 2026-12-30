@@ -1689,7 +1689,8 @@
             "GAMING",
             "AI REGULATION",
             "AMATEUR RADIO",
-            "INTERNET HISTORY"
+            "INTERNET HISTORY",
+            "AVIATION"
         ],
         "ID": 9,
         "Sub Categories": [
@@ -1740,6 +1741,10 @@
             {
                 "Name": "INTERNET HISTORY",
                 "ID": 2813
+            },
+            {
+                "Name": "AVIATION",
+                "ID": 2924
             }
         ]
     },
