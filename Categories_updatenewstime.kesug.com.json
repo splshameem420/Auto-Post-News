@@ -292,7 +292,9 @@
             "PHOTOJOURNALISM",
             "EXPLOSIVES",
             "SOUTH ASIA POLITICS",
-            "DEFENSE & DIPLOMACY"
+            "DEFENSE & DIPLOMACY",
+            "NEW YEAR CELEBRATIONS",
+            "INTERNATIONAL AFFAIRS"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1423,6 +1425,14 @@
             {
                 "Name": "DEFENSE & DIPLOMACY",
                 "ID": 2973
+            },
+            {
+                "Name": "NEW YEAR CELEBRATIONS",
+                "ID": 2984
+            },
+            {
+                "Name": "INTERNATIONAL AFFAIRS",
+                "ID": 2990
             }
         ]
     },
@@ -2087,7 +2097,8 @@
             "READING HABITS",
             "RELIGION",
             "AWARDS",
-            "MISSING CHILDREN"
+            "MISSING CHILDREN",
+            "WINTER RELIEF"
         ],
         "Sub Categories": [
             {
@@ -2113,6 +2124,10 @@
             {
                 "Name": "MISSING CHILDREN",
                 "ID": 2670
+            },
+            {
+                "Name": "WINTER RELIEF",
+                "ID": 2979
             }
         ]
     },
