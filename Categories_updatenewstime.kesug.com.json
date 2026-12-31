@@ -290,7 +290,9 @@
             "US FOREIGN POLICY",
             "GLOBAL CRISIS",
             "PHOTOJOURNALISM",
-            "EXPLOSIVES"
+            "EXPLOSIVES",
+            "SOUTH ASIA POLITICS",
+            "DEFENSE & DIPLOMACY"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1413,6 +1415,14 @@
             {
                 "Name": "EXPLOSIVES",
                 "ID": 2956
+            },
+            {
+                "Name": "SOUTH ASIA POLITICS",
+                "ID": 2967
+            },
+            {
+                "Name": "DEFENSE & DIPLOMACY",
+                "ID": 2973
             }
         ]
     },

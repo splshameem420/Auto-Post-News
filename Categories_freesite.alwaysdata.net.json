@@ -1152,7 +1152,8 @@
             "BILLIONAIRES",
             "ENTREPRENEURSHIP",
             "ENERGY & COMMODITIES",
-            "RAILWAYS"
+            "RAILWAYS",
+            "TRADE AND LOGISTICS"
         ],
         "ID": 205,
         "Sub Categories": [
@@ -1235,6 +1236,10 @@
             {
                 "Name": "RAILWAYS",
                 "ID": 2643
+            },
+            {
+                "Name": "TRADE AND LOGISTICS",
+                "ID": 2957
             }
         ]
     },
@@ -1276,7 +1281,8 @@
             "HEALTHCARE REFORM",
             "DISEASE OUTBREAK",
             "YOUTH EVENT",
-            "MEN'S HEALTH"
+            "MEN'S HEALTH",
+            "FITNESS"
         ],
         "ID": 106,
         "Sub Categories": [
@@ -1367,6 +1373,10 @@
             {
                 "Name": "MEN'S HEALTH",
                 "ID": 2779
+            },
+            {
+                "Name": "FITNESS",
+                "ID": 2966
             }
         ]
     },
