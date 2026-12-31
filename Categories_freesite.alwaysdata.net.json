@@ -227,7 +227,8 @@
             "REAL ESTATE",
             "INTERNATIONAL PROTESTS",
             "US CUBA CONFLICT",
-            "PRISON UNREST"
+            "PRISON UNREST",
+            "LAW ENFORCEMENT"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1106,6 +1107,10 @@
             {
                 "Name": "PRISON UNREST",
                 "ID": 2928
+            },
+            {
+                "Name": "LAW ENFORCEMENT",
+                "ID": 2953
             }
         ]
     },

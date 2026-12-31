@@ -288,7 +288,9 @@
             "US CUBA CONFLICT",
             "ENVIRONMENTAL CRISIS",
             "US FOREIGN POLICY",
-            "GLOBAL CRISIS"
+            "GLOBAL CRISIS",
+            "PHOTOJOURNALISM",
+            "EXPLOSIVES"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1403,6 +1405,14 @@
             {
                 "Name": "GLOBAL CRISIS",
                 "ID": 2931
+            },
+            {
+                "Name": "PHOTOJOURNALISM",
+                "ID": 2952
+            },
+            {
+                "Name": "EXPLOSIVES",
+                "ID": 2956
             }
         ]
     },
