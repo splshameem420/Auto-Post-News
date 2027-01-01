@@ -295,7 +295,8 @@
             "DEFENSE & DIPLOMACY",
             "NEW YEAR CELEBRATIONS",
             "INTERNATIONAL AFFAIRS",
-            "AVALANCHE"
+            "AVALANCHE",
+            "SABOTAGE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1438,6 +1439,10 @@
             {
                 "Name": "AVALANCHE",
                 "ID": 3006
+            },
+            {
+                "Name": "SABOTAGE",
+                "ID": 3014
             }
         ]
     },
