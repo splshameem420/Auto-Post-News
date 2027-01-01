@@ -294,7 +294,8 @@
             "SOUTH ASIA POLITICS",
             "DEFENSE & DIPLOMACY",
             "NEW YEAR CELEBRATIONS",
-            "INTERNATIONAL AFFAIRS"
+            "INTERNATIONAL AFFAIRS",
+            "AVALANCHE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1433,6 +1434,10 @@
             {
                 "Name": "INTERNATIONAL AFFAIRS",
                 "ID": 2990
+            },
+            {
+                "Name": "AVALANCHE",
+                "ID": 3006
             }
         ]
     },
@@ -1479,7 +1484,8 @@
             "INTEREST RATES",
             "JUDICIAL SERVICE",
             "CURRENCY EXCHANGE",
-            "PUBLIC ADMINISTRATION"
+            "PUBLIC ADMINISTRATION",
+            "INVESTMENT AND ECONOMY"
         ],
         "ID": 169,
         "Sub Categories": [
@@ -1582,6 +1588,10 @@
             {
                 "Name": "PUBLIC ADMINISTRATION",
                 "ID": 2943
+            },
+            {
+                "Name": "INVESTMENT AND ECONOMY",
+                "ID": 3000
             }
         ]
     },

@@ -229,7 +229,8 @@
             "US CUBA CONFLICT",
             "PRISON UNREST",
             "LAW ENFORCEMENT",
-            "AUTO INDUSTRY"
+            "AUTO INDUSTRY",
+            "URBAN HISTORY"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1116,6 +1117,10 @@
             {
                 "Name": "AUTO INDUSTRY",
                 "ID": 2976
+            },
+            {
+                "Name": "URBAN HISTORY",
+                "ID": 2996
             }
         ]
     },
@@ -1287,7 +1292,8 @@
             "DISEASE OUTBREAK",
             "YOUTH EVENT",
             "MEN'S HEALTH",
-            "FITNESS"
+            "FITNESS",
+            "MEDICAL IMAGING"
         ],
         "ID": 106,
         "Sub Categories": [
@@ -1382,6 +1388,10 @@
             {
                 "Name": "FITNESS",
                 "ID": 2966
+            },
+            {
+                "Name": "MEDICAL IMAGING",
+                "ID": 2985
             }
         ]
     },
