@@ -230,7 +230,9 @@
             "PRISON UNREST",
             "LAW ENFORCEMENT",
             "AUTO INDUSTRY",
-            "URBAN HISTORY"
+            "URBAN HISTORY",
+            "ADMISSION FRAUD",
+            "HUMANITARIAN CRISIS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1121,6 +1123,14 @@
             {
                 "Name": "URBAN HISTORY",
                 "ID": 2996
+            },
+            {
+                "Name": "ADMISSION FRAUD",
+                "ID": 3002
+            },
+            {
+                "Name": "HUMANITARIAN CRISIS",
+                "ID": 3009
             }
         ]
     },

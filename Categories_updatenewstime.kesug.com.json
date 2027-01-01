@@ -296,7 +296,10 @@
             "NEW YEAR CELEBRATIONS",
             "INTERNATIONAL AFFAIRS",
             "AVALANCHE",
-            "SABOTAGE"
+            "SABOTAGE",
+            "EXPLOSION ACCIDENT",
+            "CLASH AND VIOLENCE",
+            "MENTAL HEALTH"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1443,6 +1446,18 @@
             {
                 "Name": "SABOTAGE",
                 "ID": 3014
+            },
+            {
+                "Name": "EXPLOSION ACCIDENT",
+                "ID": 3021
+            },
+            {
+                "Name": "CLASH AND VIOLENCE",
+                "ID": 3023
+            },
+            {
+                "Name": "MENTAL HEALTH",
+                "ID": 3025
             }
         ]
     },
