@@ -232,7 +232,8 @@
             "AUTO INDUSTRY",
             "URBAN HISTORY",
             "ADMISSION FRAUD",
-            "HUMANITARIAN CRISIS"
+            "HUMANITARIAN CRISIS",
+            "LAND RIGHTS"
         ],
         "ID": 48,
         "Sub Categories": [
@@ -1131,6 +1132,10 @@
             {
                 "Name": "HUMANITARIAN CRISIS",
                 "ID": 3009
+            },
+            {
+                "Name": "LAND RIGHTS",
+                "ID": 3025
             }
         ]
     },
@@ -2096,7 +2101,8 @@
             "MOVIES",
             "FILM",
             "CELEBRITY PROFILE",
-            "FILM PHOTOGRAPHY"
+            "FILM PHOTOGRAPHY",
+            "SOUTH CINEMA"
         ],
         "Sub Categories": [
             {
@@ -2166,6 +2172,10 @@
             {
                 "Name": "FILM PHOTOGRAPHY",
                 "ID": 2733
+            },
+            {
+                "Name": "SOUTH CINEMA",
+                "ID": 3017
             }
         ]
     },

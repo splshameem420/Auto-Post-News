@@ -299,7 +299,8 @@
             "SABOTAGE",
             "EXPLOSION ACCIDENT",
             "CLASH AND VIOLENCE",
-            "MENTAL HEALTH"
+            "MENTAL HEALTH",
+            "WEATHER"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1458,6 +1459,10 @@
             {
                 "Name": "MENTAL HEALTH",
                 "ID": 3025
+            },
+            {
+                "Name": "WEATHER",
+                "ID": 3030
             }
         ]
     },
