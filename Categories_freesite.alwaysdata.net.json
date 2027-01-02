@@ -2102,7 +2102,8 @@
             "FILM",
             "CELEBRITY PROFILE",
             "FILM PHOTOGRAPHY",
-            "SOUTH CINEMA"
+            "SOUTH CINEMA",
+            "KOREAN ENTERTAINMENT"
         ],
         "Sub Categories": [
             {
@@ -2176,6 +2177,10 @@
             {
                 "Name": "SOUTH CINEMA",
                 "ID": 3017
+            },
+            {
+                "Name": "KOREAN ENTERTAINMENT",
+                "ID": 3031
             }
         ]
     },

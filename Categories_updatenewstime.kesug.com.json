@@ -300,7 +300,8 @@
             "EXPLOSION ACCIDENT",
             "CLASH AND VIOLENCE",
             "MENTAL HEALTH",
-            "WEATHER"
+            "WEATHER",
+            "INCIDENT RESCUE"
         ],
         "ID": 6,
         "Sub Categories": [
@@ -1463,6 +1464,10 @@
             {
                 "Name": "WEATHER",
                 "ID": 3030
+            },
+            {
+                "Name": "INCIDENT RESCUE",
+                "ID": 3035
             }
         ]
     },
